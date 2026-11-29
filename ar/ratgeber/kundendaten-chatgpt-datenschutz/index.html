@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>بيانات الزبائن وChatGPT: فحص حماية البيانات للمشاريع الصغيرة | nimcode</title>
+  <meta name="description" content="ما هي البيانات التي لا يجوز إدخالها في ChatGPT وأدوات الذكاء الاصطناعي؟ فحص حماية البيانات للحرفيين والصالونات والعيادات والمطاعم، مع قواعد جاهزة لفريقك.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="بيانات الزبائن وChatGPT: فحص حماية البيانات للمشاريع الصغيرة | nimcode">
+  <meta property="og:description" content="ما هي البيانات التي لا يجوز إدخالها في ChatGPT وأدوات الذكاء الاصطناعي؟ فحص حماية البيانات للحرفيين والصالونات والعيادات والمطاعم، مع قواعد جاهزة لفريقك.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://nimcode.de/ar/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ar/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <link rel="stylesheet" href="/css/style.css?v=20261123">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261130">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "بيانات الزبائن وChatGPT: فحص حماية البيانات للمشاريع الصغيرة",
+  "description": "ما هي البيانات التي لا يجوز إدخالها في ChatGPT وأدوات الذكاء الاصطناعي؟ فحص حماية البيانات للحرفيين والصالونات والعيادات والمطاعم، مع قواعد جاهزة لفريقك.",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "inLanguage": "ar",
+  "author": {
+    "@type": "Person",
+    "name": "Manar Sras",
+    "url": "https://nimcode.de/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "nimcode",
+    "url": "https://nimcode.de/"
+  },
+  "mainEntityOfPage": "https://nimcode.de/ar/ratgeber/kundendaten-chatgpt-datenschutz/",
+  "image": "https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg"
+}
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+      <div class="container nav">
+        <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="siteMenu"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+          <a href="/ar/websites/" class="nav-link">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/" class="nav-link">مطاعم</a>
+          <a href="/demo/" class="nav-link">عرض تجريبي</a>
+          <a href="/ar/ratgeber/" class="nav-link" aria-current="page">نصائح</a>
+          <a href="/ar/#services" class="nav-link">الخدمات</a>
+          <a href="/ar/#pricing" class="nav-link">الباقات</a>
+          <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+          <a class="nav-btn lang-switch" href="/ratgeber/kundendaten-chatgpt-datenschutz/" hreflang="de" lang="de" title="Deutsch">DE</a>
+          <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+          <a href="/contact/" class="cta">اطلب مشروعك</a>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <article class="section article">
+      <div class="container article-container">
+        <nav class="breadcrumb" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a> ‹ <a href="/ar/ratgeber/">نصائح</a> ‹ <span>بيانات الزبائن وChatGPT</span></nav>
+        <span class="section-kicker">الذكاء الاصطناعي في العمل اليومي</span>
+        <h1>ما هي بيانات الزبائن التي لا يجوز إدخالها في ChatGPT؟ فحص حماية البيانات للمشاريع الصغيرة</h1>
+        <p class="article-meta"><time datetime="2026-12-01">1 ديسمبر 2026</time> · مدة القراءة 6 دقائق · مانار سراس، nimcode</p>
+        <div class="prose">
+
+<p class="lead">أدوات مثل ChatGPT وMicrosoft Copilot وGoogle Gemini توفر على المشاريع الصغيرة وقتاً كل يوم: للرد على التقييمات، وكتابة العروض، ونصوص الموقع. لكن كل ما تكتبه هناك يخرج من محلك. مع بعض القواعد البسيطة تستطيع استخدام الذكاء الاصطناعي براحة ومن دون قلق على حماية البيانات.</p>
+
+<p>قاعدة سهلة: <strong>ما لا تكتبه على بطاقة بريدية مكشوفة، لا تُدخله في أداة ذكاء اصطناعي عامة.</strong></p>
+
+<h2>هذه البيانات لا تُدخلها</h2>
+<ul class="check-list">
+  <li><strong>بيانات التواصل مع الزبائن:</strong> الأسماء والعناوين وأرقام الهواتف والبريد الإلكتروني.</li>
+  <li><strong>البيانات الصحية:</strong> العلاجات والتشخيصات والحساسية. هذه بيانات محمية بشكل خاص حسب المادة 9 من اللائحة الأوروبية لحماية البيانات (DSGVO). وفي العيادات يُضاف واجب السرية المهنية.</li>
+  <li><strong>البيانات البنكية وبيانات الدفع:</strong> رقم IBAN وأرقام البطاقات والفواتير التي فيها أسماء الزبائن.</li>
+  <li><strong>بيانات الموظفين:</strong> الإجازات المرضية والرواتب والتقييمات.</li>
+  <li><strong>بيانات الدخول:</strong> كلمات السر والأرقام السرية والدخول إلى أنظمة الكاشير والحسابات.</li>
+</ul>
+
+<h2>هذا غالباً لا مشكلة فيه</h2>
+<ul class="check-list">
+  <li>نصوص عن عملك وخدماتك أو قائمة طعامك.</li>
+  <li>أسئلة عامة، مثل: «كيف أكتب اعتذاراً لطيفاً؟»</li>
+  <li>طلبات زبائن بعد حذف كل المعلومات الشخصية منها.</li>
+</ul>
+
+<h2>العمل الآمن مع الذكاء الاصطناعي في 4 خطوات</h2>
+<ol class="article-steps">
+  <li><strong>رموز بدل البيانات الحقيقية.</strong> اكتب رموزاً مثل <bdi dir="ltr">[Kunde]</bdi> أو <bdi dir="ltr">[Adresse]</bdi> أو <bdi dir="ltr">[Termin]</bdi> بدل المعلومات الحقيقية، وضع البيانات الحقيقية في النهاية داخل برنامجك أنت.</li>
+  <li><strong>أوقف استخدام بياناتك للتدريب.</strong> في ChatGPT افتح الإعدادات ثم قسم التحكم بالبيانات، وأوقف خيار تحسين النموذج للجميع (في الواجهة الألمانية: <bdi dir="ltr">Einstellungen → Datenkontrollen → „Das Modell für alle verbessern“</bdi>). أو استخدم «محادثة مؤقتة»: لا تُستخدم للتدريب، لكن OpenAI تقول إنها قد تُحفظ حتى 30 يوماً لأسباب أمنية.</li>
+  <li><strong>حساب للعمل وليس حساباً شخصياً.</strong> استخدم حساباً خاصاً بالمحل، لا الحسابات الشخصية للموظفين. وإذا كان عدة أشخاص يستخدمون الذكاء الاصطناعي، فقد تكون باقة Business مناسبة: حسب OpenAI لا تُستخدم محتويات مساحات العمل من نوع <bdi dir="ltr">Business</bdi> أو <bdi dir="ltr">Enterprise</bdi> للتدريب بشكل افتراضي، ويمكن توقيع عقد معالجة بيانات.</li>
+  <li><strong>راجع النتيجة.</strong> الذكاء الاصطناعي قد يخترع معلومات. اقرأ كل نص قبل إرساله للزبون، وأرسله باسمك.</li>
+</ol>
+
+<div class="article-note">
+  <strong>ملاحظة:</strong> القوالب مكتوبة بالألمانية عن قصد، لأن زبائنك وموظفيك في ألمانيا. انسخها كما هي.
+</div>
+
+<h2>قالب: الرد على طلب زبون من دون بياناته</h2>
+<pre class="prompt" dir="ltr"><code>Du bist Inhaber von [Ihr Betrieb, z. B. „Malerbetrieb in Bad Bramstedt“].
+Schreibe eine freundliche, kurze Antwort auf diese Kundenanfrage.
+Verwende nur die Platzhalter [Kunde], [Datum] und [Preis] – keine echten Namen.
+Ton: per „Sie“, höchstens 5 Sätze, mit klarem nächsten Schritt.
+
+Anfrage (ohne persönliche Daten): „[Inhalt der Anfrage hier einfügen]“</code></pre>
+
+<h2>قالب: قواعد الذكاء الاصطناعي لفريقك</h2>
+<p>علّق هذه القواعد القصيرة في المحل أو أرسلها لفريقك، وعدّلها بما يناسب عملك:</p>
+<pre class="prompt" dir="ltr"><code>KI-Regeln in unserem Betrieb
+1. KI nur mit dem Betriebs-Konto nutzen, nicht mit privaten Konten.
+2. Keine Namen, Adressen, Telefonnummern oder Gesundheitsdaten eingeben.
+3. Platzhalter verwenden: [Kunde], [Adresse], [Termin].
+4. Jeden KI-Text vor dem Versand lesen und anpassen.
+5. Rechtstexte (Impressum, AGB, Verträge) nicht von KI schreiben lassen.
+Bei Unsicherheit: erst fragen, dann eingeben.</code></pre>
+
+<div class="article-note">
+  <strong>للمعلومية:</strong> نشر مؤتمر هيئات حماية البيانات الألمانية (Datenschutzkonferenz) دليلاً بعنوان «الذكاء الاصطناعي وحماية البيانات». ومن توصياته: التحقق أولاً هل البيانات الشخصية ضرورية أصلاً، واستخدام الذكاء الاصطناعي في العمل عبر حسابات العمل فقط، ومراجعة النتائج دائماً بعين ناقدة.
+</div>
+
+<h2>انتبه إلى هذه النقاط</h2>
+<ul class="check-list">
+  <li><strong>الإعدادات قد تتغير.</strong> الشركات تعدّل خياراتها باستمرار. راجع إعدادات الخصوصية في أداتك من وقت لآخر.</li>
+  <li><strong>روبوت محادثة على موقعك؟</strong> إذا أضفت روبوت ذكاء اصطناعي إلى موقعك، يجب ذكر ذلك في سياسة الخصوصية.</li>
+  <li><strong>اسأل عند الشك.</strong> هذه المقالة مساعدة عملية وليست استشارة قانونية. في البيانات الصحية أو بيانات الموظفين اسأل مسؤول حماية البيانات أو محامياً مختصاً.</li>
+</ul>
+
+<h2>الخلاصة</h2>
+<p>الذكاء الاصطناعي وحماية البيانات يمكن أن يجتمعا. مع الرموز بدل البيانات الحقيقية، وإيقاف التدريب، وحساب خاص بالعمل، تكون جاهزاً للعمل اليومي. وزبائنك يثقون بأن بياناتهم تبقى عندك.</p>
+
+        </div>
+
+        <aside class="article-cta">
+          <h2>الذكاء الاصطناعي في عملك – بالطريقة الصحيحة؟</h2>
+          <p>أريك كيف تستخدم الذكاء الاصطناعي بشكل مفيد لموقعك وملفك على Google وطلبات الزبائن. بتواصل شخصي وبوضوح، بالعربية أو الألمانية.</p>
+          <div class="hero-actions">
+            <a href="/contact/" class="btn">اطلب مجاناً</a>
+            <a href="/ar/websites/" class="btn btn-secondary">مواقع للمشاريع الصغيرة</a>
+          </div>
+        </aside>
+
+        <p class="article-back"><a href="/ar/ratgeber/">→ كل المقالات</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">nimcode</div>
+          <p
+          >مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="/ar/websites/">مواقع إلكترونية</a>
+          <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/">مطاعم</a>
+          <a href="/demo/">عرض تجريبي</a>
+          <a href="/ar/ratgeber/">نصائح</a>
+          <a href="/ar/#portfolio">أعمالنا</a>
+          <a href="/contact/">تواصل</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="/impressum.html">Impressum</a>
+          <a href="/datenschutz.html">سياسة الخصوصية</a>
+          <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© nimcode</span>
+      </div>
+    </footer>
+
+  <a href="/contact/" class="floating-cta">ابدأ مشروعك</a>
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>

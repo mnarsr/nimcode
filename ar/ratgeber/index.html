@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>نصائح للمشاريع الصغيرة: الموقع وGoogle والذكاء الاصطناعي | nimcode</title>
+  <meta name="description" content="نصائح عملية بالعربية للمشاريع الصغيرة في ألمانيا: الرد على تقييمات Google، قائمة الطعام بالذكاء الاصطناعي، وحماية بيانات الزبائن.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="نصائح للمشاريع الصغيرة: الموقع وGoogle والذكاء الاصطناعي | nimcode">
+  <meta property="og:description" content="نصائح عملية بالعربية للمشاريع الصغيرة في ألمانيا: الرد على تقييمات Google، قائمة الطعام بالذكاء الاصطناعي، وحماية بيانات الزبائن.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/ar/ratgeber/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/img/og/ratgeber.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://nimcode.de/img/og/ratgeber.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ar/ratgeber/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/ratgeber/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/ratgeber/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/ratgeber/">
+  <link rel="stylesheet" href="/css/style.css?v=20261123">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261130">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "nimcode Ratgeber",
+  "url": "https://nimcode.de/ar/ratgeber/",
+  "inLanguage": "ar",
+  "publisher": {
+    "@type": "Organization",
+    "name": "nimcode",
+    "url": "https://nimcode.de/"
+  },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "نصائح للمشاريع الصغيرة: الموقع وGoogle والذكاء الاصطناعي",
+      "url": "https://nimcode.de/ar/ratgeber/kundendaten-chatgpt-datenschutz/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Google-Bewertungen in 2 Minuten beantworten – mit KI",
+      "url": "https://nimcode.de/ar/ratgeber/google-bewertungen-mit-ki-beantworten/",
+      "datePublished": "2026-11-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Restaurant: Speisekarte und Social-Media-Posts mit KI schreiben",
+      "url": "https://nimcode.de/ar/ratgeber/restaurant-speisekarte-und-posts-mit-ki/",
+      "datePublished": "2026-11-23"
+    }
+  ]
+}
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+      <div class="container nav">
+        <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="siteMenu"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+          <a href="/ar/websites/" class="nav-link">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/" class="nav-link">مطاعم</a>
+          <a href="/demo/" class="nav-link">عرض تجريبي</a>
+          <a href="/ar/ratgeber/" class="nav-link" aria-current="page">نصائح</a>
+          <a href="/ar/#services" class="nav-link">الخدمات</a>
+          <a href="/ar/#pricing" class="nav-link">الباقات</a>
+          <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+          <a class="nav-btn lang-switch" href="/ratgeber/" hreflang="de" lang="de" title="Deutsch">DE</a>
+          <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+          <a href="/contact/" class="cta">اطلب مشروعك</a>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="gradient-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-text">
+          <span class="eyebrow">نصائح</span>
+          <h1>نصائح عملية للمشاريع الصغيرة: الموقع وGoogle والذكاء الاصطناعي في العمل اليومي</h1>
+          <p>مختصرة وواضحة وقابلة للتطبيق فوراً. للحرفيين والصالونات والعيادات والمحلات والجمعيات والمطاعم في هامبورغ وباد برامشتيت والمناطق المحيطة. القوالب داخل المقالات بالألمانية، لأن زبائنك في ألمانيا.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section ratgeber-list">
+      <div class="container">
+        <div class="ratgeber-grid">
+          <a class="card ratgeber-card" href="/ar/ratgeber/kundendaten-chatgpt-datenschutz/">
+            <span class="card-kicker">الذكاء الاصطناعي · 6 دقائق</span>
+            <h2>ما هي بيانات الزبائن التي لا يجوز إدخالها في ChatGPT؟</h2>
+            <p>فحص حماية البيانات للمشاريع الصغيرة: ما الممنوع، وأي إعداد يجب تغييره، وقواعد جاهزة لفريقك.</p>
+            <span class="ratgeber-more">اقرأ المزيد ←</span>
+          </a>
+          <a class="card ratgeber-card" href="/ar/ratgeber/google-bewertungen-mit-ki-beantworten/">
+            <span class="card-kicker">الذكاء الاصطناعي · 5 دقائق</span>
+            <h2>الرد على تقييمات Google في دقيقتين – بمساعدة الذكاء الاصطناعي</h2>
+            <p>كل رد على تقييم يقول للزبائن الجدد: هنا أحد يهتم. مع قالب جيد لا يأخذ ذلك أكثر من دقيقتين.</p>
+            <span class="ratgeber-more">اقرأ المزيد ←</span>
+          </a>
+          <a class="card ratgeber-card" href="/ar/ratgeber/restaurant-speisekarte-und-posts-mit-ki/">
+            <span class="card-kicker">المطاعم · 6 دقائق</span>
+            <h2>للمطاعم: قائمة الطعام والمنشورات بالذكاء الاصطناعي</h2>
+            <p>أوصاف جيدة للأطباق تزيد الطلبات. مع الذكاء الاصطناعي تكتبها في دقائق لقائمة الطعام والمتجر وInstagram.</p>
+            <span class="ratgeber-more">اقرأ المزيد ←</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">أسئلة؟</span>
+          <h2>هل تريد مقالة عن موضوع معيّن؟</h2>
+          <p>اكتب لي السؤال الذي يشغلك في عملك اليومي. أفضل الأسئلة تصبح المقالة القادمة.</p>
+        </div>
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">أرسل سؤالك</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">nimcode</div>
+          <p
+          >مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="/ar/websites/">مواقع إلكترونية</a>
+          <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/">مطاعم</a>
+          <a href="/demo/">عرض تجريبي</a>
+          <a href="/ar/ratgeber/">نصائح</a>
+          <a href="/ar/#portfolio">أعمالنا</a>
+          <a href="/contact/">تواصل</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="/impressum.html">Impressum</a>
+          <a href="/datenschutz.html">سياسة الخصوصية</a>
+          <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© nimcode</span>
+      </div>
+    </footer>
+
+  <a href="/contact/" class="floating-cta">ابدأ مشروعك</a>
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
