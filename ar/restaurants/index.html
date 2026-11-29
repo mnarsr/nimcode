@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>نظام طلبات أونلاين للمطاعم من دون عمولة | nimcode</title>
+  <meta name="description" content="صفحة طلبات خاصة بمطعمك مع WooCommerce وتطبيق كاشير يطبع الفاتورة تلقائياً. من دون عمولة لأي منصة. هامبورغ وباد برامشتيت، استشارة بالعربية.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="نظام طلبات أونلاين للمطاعم من دون عمولة | nimcode">
+  <meta property="og:description" content="صفحة طلبات خاصة بمطعمك مع WooCommerce وتطبيق كاشير يطبع الفاتورة تلقائياً. من دون عمولة لأي منصة. هامبورغ وباد برامشتيت، استشارة بالعربية.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/ar/restaurants/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ar/restaurants/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/restaurants/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/restaurants/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/restaurants/">
+  <link rel="stylesheet" href="/css/style.css?v=20261122">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261129">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Service",
+    "name":"Nimcode Order & Nimcode-KDS",
+    "serviceType":"Online-Bestellsystem und Kassen-App für Restaurants",
+    "provider":{"@type":"ProfessionalService","name":"nimcode","url":"https://nimcode.de/"},
+    "areaServed":"DE",
+    "description":"WordPress/WooCommerce-Bestellsystem für Restaurants mit Windows-Kassen-App für Alarm und Bon-Druck."
+  }
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="siteMenu">☰</button>
+
+      <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+        <a href="/ar/websites/" class="nav-link">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/" class="nav-link" aria-current="page">مطاعم</a>
+        <a href="/demo/" class="nav-link">عرض تجريبي</a>
+        <a href="/ratgeber/" class="nav-link">نصائح</a>
+        <a href="/ar/#services" class="nav-link">الخدمات</a>
+        <a href="/ar/#pricing" class="nav-link">الباقات</a>
+        <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+        <a class="nav-btn lang-switch" href="/restaurants/" hreflang="de" lang="de" title="Deutsch">DE</a>
+        <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+        <a href="/contact/" class="cta">اطلب مشروعك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="gradient-bg" aria-hidden="true"></div>
+      <div class="container split">
+        <div class="hero-text">
+          <span class="eyebrow">للمطاعم</span>
+          <h1>طلبات أونلاين من دون عمولة. حتى الفاتورة في المطبخ.</h1>
+          <p>Nimcode Order هي صفحة الطلبات الخاصة بك مع WordPress وWooCommerce. أما Nimcode-KDS فيعمل على كمبيوتر الكاشير، وينبّهك عند كل طلب جديد، ويطبع الفاتورة على طابعتك الحرارية.</p>
+          <div class="hero-actions">
+            <a href="/demo/" class="btn">شاهد العرض التجريبي</a>
+            <a href="/contact/" class="btn btn-secondary">اطلب عرضاً تجريبياً</a>
+          </div>
+          <div class="hero-points">
+            <span>صفحة طلبات خاصة</span>
+            <span>تنبيه وطباعة فاتورة</span>
+            <span>تجهيز شخصي</span>
+          </div>
+        </div>
+
+        <figure class="shot">
+          <img src="/img/menu.webp" width="1400" height="897" alt="قائمة طعام Nimcode Order مع التوصيل والاستلام والفئات" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="ablauf">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">خطوات العمل</span>
+          <h2>من الطلب حتى الفاتورة، بشكل تلقائي</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <h3>الزبون يطلب منك مباشرة</h3>
+            <p>على موقعك يختار الزبون الطبق والحجم والإضافات، ثم التوصيل أو الاستلام. من دون إعادة تحميل الصفحة، وبسرعة على الجوال.</p>
+          </article>
+          <article class="step">
+            <h3>Nimcode Order يستقبل الطلب</h3>
+            <p>يصل الطلب إلى WooCommerce مع كل الخيارات والملاحظات والوقت المطلوب. وفي لوحة الإدارة ترى المبيعات والأطباق الأكثر طلباً.</p>
+          </article>
+          <article class="step">
+            <h3>Nimcode-KDS ينبّه ويطبع</h3>
+            <p>على كمبيوتر الكاشير يرنّ التنبيه ويظهر الطلب بشكل كبير على الشاشة اللمسية. لمسة واحدة وتخرج الفاتورة من الطابعة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bestellsystem">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">Nimcode Order</span>
+          <h2>صفحة الطلبات لزبائنك</h2>
+        </div>
+
+        <div class="shots-row shots-row-wide">
+          <figure class="shot" style="--r:.671">
+            <img src="/img/options.webp" width="560" height="835" loading="lazy" alt="اختيار الحجم والإضافات والصلصات لبيتزا">
+            <figcaption>الحجم والإضافات والصلصات، مع سعر إضافي</figcaption>
+          </figure>
+          <figure class="shot" style="--r:.555">
+            <img src="/img/cart.webp" width="494" height="890" loading="lazy" alt="سلة مع الإضافات والملاحظة والتوصيل أو الاستلام">
+            <figcaption>سلة مشتريات مع ملاحظة لكل صنف</figcaption>
+          </figure>
+          <figure class="shot" style="--r:.823">
+            <img src="/img/checkout.webp" width="790" height="960" loading="lazy" alt="دفع مختصر مع عنوان ووقت الاستلام والدفع نقداً">
+            <figcaption>دفع مختصر مع وقت الاستلام</figcaption>
+          </figure>
+        </div>
+
+        <ul class="check-list">
+          <li>استخدام من دون إعادة تحميل الصفحة: قائمة الطعام والسلة والخيارات</li>
+          <li>مجموعات خيارات مرنة: الأحجام والإضافات والصلصات مع سعر إضافي، ولكل نوع على حدة</li>
+          <li>توصيل أو استلام، ومنطقة توصيل وحد أدنى للطلب حسب الرمز البريدي</li>
+          <li>سعر عادي عند التوصيل، وسعر عرض عند الاستلام (قابل للضبط)</li>
+          <li>شريط فئات في الأعلى، والوقت المطلوب عند الدفع، وأوقات العمل وإيقاف الطلبات بنقرة</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="verwaltung">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">الإدارة</span>
+          <h2>سهل الضبط، وواضح في لوحة إدارة WordPress</h2>
+        </div>
+
+        <div class="split split-wide">
+          <figure class="shot">
+            <img src="/img/dashboard.webp" width="1600" height="764" loading="lazy" alt="لوحة المعلومات مع الطلبات والمبيعات والطبق الأقوى">
+            <figcaption>لوحة المعلومات: المبيعات، الطبق الأقوى، الطلبات حسب الساعة</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/img/settings.webp" width="1600" height="1212" loading="lazy" alt="الإعدادات: العنوان والأسعار والأوقات والدفع">
+            <figcaption>الإعدادات: العنوان، الأسعار، الأوقات، الدفع</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kassen-app">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">Nimcode-KDS</span>
+          <h2>تطبيق الكاشير: لا يضيع أي طلب</h2>
+        </div>
+
+        <div class="shots-row shots-row-wide shots-row-stack">
+          <figure class="shot" style="--r:2.18">
+            <img src="/img/kds.webp" width="1600" height="734" loading="lazy" alt="Nimcode-KDS مع بطاقات الطلبات للاستلام والتوصيل">
+            <figcaption>قائمة الطلبات: الاستلام والتوصيل بألوان مختلفة</figcaption>
+          </figure>
+          <figure class="shot" style="--r:.504">
+            <img src="/img/bon.webp" width="272" height="540" loading="lazy" alt="معاينة فاتورة للطابعة الحرارية 80 ملم">
+            <figcaption>فاتورة للطابعة الحرارية</figcaption>
+          </figure>
+        </div>
+
+        <ul class="check-list">
+          <li>تنبيه مع كل طلب جديد، مع اختيار الصوت وزر «تمت المشاهدة» لكل طلب</li>
+          <li>طباعة الفاتورة على طابعة حرارية 80 ملم، مع رأس وتذييل ورمز QR اختياري للسائق</li>
+          <li>الإضافات وملاحظات الأصناف وملاحظة الزبون تظهر على البطاقة وعلى الفاتورة</li>
+          <li>مصمّم للشاشة اللمسية: اسحب، المس، وانتهى</li>
+        </ul>
+        <p class="page-note">يعمل التطبيق على Windows. الصور تعرض بيانات تجريبية، وبيانات الزبائن مخفية.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="section-kicker">أسئلة شائعة</span>
+          <h2>أسئلة شائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>ماذا أحتاج لذلك؟</summary>
+            <p>موقع بـ WordPress وWooCommerce (أو موقع جديد أجهّزه لك)، وكمبيوتر Windows عند الكاشير، وطابعة حرارية، مثلاً طابعة 80 ملم عبر USB.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل يمكنني استخدام كل منهما بشكل منفصل؟</summary>
+            <p>تطبيق الكاشير مصمّم للعمل مع Nimcode Order. وما هو الأنسب لمطعمك نحدده في المحادثة الأولى.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>كيف يدفع الزبائن؟</summary>
+            <p>الدفع نقداً عند التوصيل أو الاستلام ممكن دائماً. ويمكن تفعيل الدفع بالبطاقة عند الاستلام من الإعدادات.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>كم التكلفة؟</summary>
+            <p>يعتمد ذلك على وضعك الحالي: هل لديك موقع، وحجم قائمة الطعام، والتجهيز في المطعم. اكتب لي باختصار وستحصل على عرض سعر ثابت.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل يوجد عرض تجريبي؟</summary>
+            <p>نعم. اطلب عرضاً تجريبياً وسأريك صفحة الطلبات ولوحة الإدارة وتطبيق الكاشير مباشرة ببيانات تجريبية.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">تواصل</span>
+          <h2>جاهز لطلبات مباشرة أكثر؟</h2>
+          <p>لنتحدث قليلاً. سأريك النظام مباشرة وأقول لك بصراحة إن كان يناسب مطعمك.</p>
+        </div>
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">اطلب عرضاً تجريبياً</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">nimcode</div>
+        <p>مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/ar/websites/">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/">مطاعم</a>
+        <a href="/demo/">عرض تجريبي</a>
+        <a href="/ratgeber/">نصائح</a>
+        <a href="/ar/#portfolio">أعمالنا</a>
+        <a href="/contact/">تواصل</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">سياسة الخصوصية</a>
+        <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© nimcode</span>
+    </div>
+  </footer>
+
+  <a href="/contact/" class="floating-cta">اطلب عرضاً تجريبياً</a>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>

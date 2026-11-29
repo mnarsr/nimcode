@@ -49,38 +49,11 @@ function initTheme() {
   });
 }
 
-/* ---------- Language ---------- */
-
-function applyLanguage(lang) {
-  const langToggle = document.getElementById("langToggle");
-  const supported = lang === "en" ? "en" : "de";
-  html.lang = supported;
-
-  document.querySelectorAll("[data-de]").forEach((element) => {
-    const text = supported === "de" ? element.dataset.de : element.dataset.en;
-    if (text) element.textContent = text;
-  });
-
-  if (langToggle) {
-    langToggle.textContent = supported === "de" ? "EN" : "DE";
-    langToggle.setAttribute(
-      "aria-label",
-      supported === "de" ? "Switch language to English" : "Sprache auf Deutsch wechseln"
-    );
-  }
-}
-
-function initLanguage() {
-  const langToggle = document.getElementById("langToggle");
-  applyLanguage(store.get(STORAGE_KEYS.lang) || html.lang || "de");
-
-  if (!langToggle) return;
-
-  langToggle.addEventListener("click", () => {
-    const next = html.lang === "de" ? "en" : "de";
-    applyLanguage(next);
-    store.set(STORAGE_KEYS.lang, next);
-  });
+/* ---------- Sprache ---------- */
+// Englisch wurde entfernt. Die arabischen Seiten liegen unter /ar/ und sind normale Links.
+// Alte Einstellung aus localStorage aufräumen, damit nichts mehr umgeschaltet wird.
+function cleanupOldLanguage() {
+  try { localStorage.removeItem(STORAGE_KEYS.lang); } catch { /* ignore */ }
 }
 
 /* ---------- Mobile menu ---------- */
@@ -292,7 +265,7 @@ function safeInit(fn) {
 function initApp() {
   [
     initTheme,
-    initLanguage,
+    cleanupOldLanguage,
     initMobileMenu,
     initReveal,
     initPointerEffects,

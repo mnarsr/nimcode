@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>إنشاء متجر إلكتروني لمحلك في هامبورغ وباد برامشتيت | nimcode</title>
+  <meta name="description" content="متجر WooCommerce خاص بمحلك من دون عمولة لأي منصة: حتى 30 منتجاً، دفع، استلام أو شحن. ابتداءً من 990 €، استشارة بالعربية والألمانية.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="إنشاء متجر إلكتروني لمحلك في هامبورغ وباد برامشتيت | nimcode">
+  <meta property="og:description" content="متجر WooCommerce خاص بمحلك من دون عمولة لأي منصة: حتى 30 منتجاً، دفع، استلام أو شحن. ابتداءً من 990 €، استشارة بالعربية والألمانية.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/ar/onlineshop/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ar/onlineshop/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/onlineshop/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/onlineshop/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/onlineshop/">
+  <link rel="stylesheet" href="/css/style.css?v=20261122">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261129">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Service",
+    "name":"Onlineshop für lokale Betriebe",
+    "serviceType":"Onlineshop-Erstellung mit WooCommerce",
+    "provider":{"@type":"ProfessionalService","name":"nimcode","url":"https://nimcode.de/"},
+    "areaServed":["Hamburg","Bad Bramstedt","Schleswig-Holstein"],
+    "offers":{"@type":"Offer","name":"Shop Start","price":"990","priceCurrency":"EUR","description":"Eigener WooCommerce-Shop mit Startseite, Impressum und Datenschutz, Bis zu 30 Produkte, Bezahlung sowie Abholung oder Versand. Domain nicht enthalten. Hosting und Updates auf Wunsch ab 49 €/Monat. Preis zzgl. MwSt."}
+  }
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="siteMenu">☰</button>
+
+      <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+        <a href="/ar/websites/" class="nav-link">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link" aria-current="page">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/" class="nav-link">مطاعم</a>
+        <a href="/demo/" class="nav-link">عرض تجريبي</a>
+        <a href="/ratgeber/" class="nav-link">نصائح</a>
+        <a href="/ar/#services" class="nav-link">الخدمات</a>
+        <a href="/ar/#pricing" class="nav-link">الباقات</a>
+        <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+        <a class="nav-btn lang-switch" href="/onlineshop/" hreflang="de" lang="de" title="Deutsch">DE</a>
+        <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+        <a href="/contact/" class="cta">اطلب مشروعك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="gradient-bg" aria-hidden="true"></div>
+      <div class="container split">
+        <div class="hero-text">
+          <span class="eyebrow">متاجر إلكترونية للمحلات المحلية</span>
+          <h1>متجرك الإلكتروني الخاص. ابدأ صغيراً، وبِع بنفسك.</h1>
+          <p>للمحلات ومتاجر المزارع والمخابز ومحلات الأطعمة الفاخرة والعلامات الصغيرة في هامبورغ وباد برامشتيت والمناطق المحيطة. أجهّز متجرك باستخدام WooCommerce: المنتجات، سلة المشتريات، الدفع، والاستلام أو الشحن. من دون عمولة لأي منصة. الاستشارة بالعربية والألمانية.</p>
+          <div class="hero-actions">
+            <a href="/contact/" class="btn">اطلب متجرك</a>
+            <a href="#demo" class="btn btn-secondary">شاهد العرض التجريبي</a>
+          </div>
+          <div class="hero-points">
+            <span>ابتداءً من 990 €</span>
+            <span>لا عمولة لأي منصة</span>
+            <span>العربية والألمانية</span>
+          </div>
+        </div>
+
+        <div class="device-stack" aria-label="المتجر التجريبي على الكمبيوتر والجوال">
+          <figure class="device-desktop">
+            <img src="/img/menu.webp" width="1400" height="897" alt="المتجر التجريبي مع فئات المنتجات على الكمبيوتر" fetchpriority="high">
+          </figure>
+          <figure class="device-phone">
+            <img src="/img/cart.webp" width="494" height="890" alt="سلة المتجر التجريبي على الجوال مع التوصيل أو الاستلام">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="المجالات">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>المحلات</span>
+          <span>متاجر المزارع</span>
+          <span>المخابز</span>
+          <span>الأطعمة الفاخرة</span>
+          <span>المطاعم السريعة</span>
+          <span>مطاعم</span>
+          <span>التجميل</span>
+          <span>العلامات الصغيرة</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>المحلات</span>
+          <span>متاجر المزارع</span>
+          <span>المخابز</span>
+          <span>الأطعمة الفاخرة</span>
+          <span>المطاعم السريعة</span>
+          <span>مطاعم</span>
+          <span>التجميل</span>
+          <span>العلامات الصغيرة</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="funktionen">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">ماذا يتضمن</span>
+          <h2>كل ما يحتاجه متجر صغير</h2>
+        </div>
+
+        <div class="industry-grid">
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🛍️</span>
+            <h3>المنتجات والفئات</h3>
+            <p>مع صور ووصف وخيارات مثل الحجم أو اللون أو الإضافات. الأسعار شاملة الضريبة ومعروضة بوضوح.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🛒</span>
+            <h3>السلة والدفع</h3>
+            <p>خطوات قليلة حتى إتمام الطلب، وسهل الاستخدام على الجوال.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">💳</span>
+            <h3>الدفع</h3>
+            <p>حسب رغبتك: PayPal أو بطاقة أو تحويل بنكي أو نقداً عند الاستلام.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">📦</span>
+            <h3>الاستلام أو الشحن</h3>
+            <p>تكاليف الشحن ومنطقة التوصيل والحد الأدنى للطلب بما يناسب عملك.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🔔</span>
+            <h3>الطلبات تحت نظرك</h3>
+            <p>بريد إلكتروني مع كل طلب، ولوحة عرض تستخدمها من دون خبرة تقنية.</p>
+          </article>
+          <a class="card industry-card industry-link" href="/ar/restaurants/">
+            <span class="industry-icon" aria-hidden="true">🍕</span>
+            <h3>المطاعم ←</h3>
+            <p>لخدمات التوصيل يوجد نظام طلبات خاص مع تطبيق كاشير وطباعة فواتير.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="container split split-example">
+        <figure class="shot example-shot">
+          <img src="/img/checkout.webp" width="790" height="960" loading="lazy" alt="صفحة الدفع في المتجر التجريبي">
+          <figcaption>صفحة الدفع في المتجر التجريبي: الاستلام، البيانات، الدفع</figcaption>
+        </figure>
+
+        <div>
+          <span class="section-kicker">عرض تجريبي</span>
+          <h2>جرّبه بنفسك</h2>
+          <p>يعرض المثال التجريبي نظام الطلبات الخاص بي للمطاعم. وهو يعمل على WooCommerce تماماً مثل أي متجر إلكتروني، لترى كيف يشعر زبائنك عند الطلب.</p>
+          <ul class="check-list example-facts">
+            <li>منتجات مع خيارات وأسعار إضافية</li>
+            <li>سلة مع توصيل أو استلام</li>
+            <li>حد أدنى للطلب ورسوم توصيل حسب المنطقة</li>
+            <li>دفع بخطوات قليلة، حتى على الجوال</li>
+          </ul>
+          <p class="section-cta hero-actions">
+            <a href="https://demo.nimorder.de" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">افتح العرض التجريبي ↗</a>
+          </p>
+          <p class="package-note">عرض تجريبي: لا يتم تنفيذ أي طلبات حقيقية.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ablauf">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">خطوات العمل</span>
+          <h2>متجرك الخاص في 4 خطوات</h2>
+        </div>
+
+        <div class="steps steps-4">
+          <article class="step">
+            <h3>محادثة قصيرة</h3>
+            <p>ماذا تريد أن تبيع، ولمن، وكيف تصل البضاعة إلى الزبون؟ بالعربية أو الألمانية.</p>
+          </article>
+          <article class="step">
+            <h3>المنتجات والدفع</h3>
+            <p>نحدد الفئات وطرق الدفع والشحن والاستلام.</p>
+          </article>
+          <article class="step">
+            <h3>البناء والاختبار</h3>
+            <p>أبني المتجر وأجري طلبات تجريبية قبل أن يطلب الزبائن الحقيقيون.</p>
+          </article>
+          <article class="step">
+            <h3>النشر والتدريب</h3>
+            <p>يصبح المتجر متاحاً، وأريك كيف تدير المنتجات والطلبات بنفسك.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="paket">
+      <div class="container split split-package">
+        <div>
+          <span class="section-kicker">الباقة</span>
+          <h2>متجر يناسب حجم عملك</h2>
+          <p class="package-intro">ليس نظام متاجر ضخماً، بل متجر واضح للمحلات المحلية. وإذا كنت تحتاج فقط إلى بطاقة تعريف على الإنترنت، فيكفيك موقع بسيط.</p>
+          <p class="section-cta hero-actions">
+            <a href="/ar/websites/" class="btn btn-secondary">المواقع ابتداءً من 590 €</a>
+          </p>
+        </div>
+
+        <article class="price-card highlight package-card">
+          <span class="price-badge">للمحلات المحلية</span>
+          <h3>Shop Start</h3>
+          <p class="price">ابتداءً من 990 €</p>
+          <ul>
+            <li>متجر WooCommerce خاص بك مع صفحة رئيسية وصفحة Impressum وسياسة الخصوصية</li>
+            <li>تجهيز حتى 30 منتجاً مع الفئات</li>
+            <li>الدفع مع الاستلام أو الشحن</li>
+            <li>مناسب للجوال والكمبيوتر</li>
+            <li>تدريب: إدارة المنتجات والطلبات بنفسك</li>
+          </ul>
+          <p class="package-note">النطاق (الدومين) غير مشمول. النصوص القانونية للمتجر (الشروط العامة وسياسة الإلغاء) من مزوّد متخصص. المنتجات الإضافية حسب الجهد. الاستضافة والتحديثات عند الطلب ابتداءً من 49 € شهرياً. الأسعار لا تشمل ضريبة القيمة المضافة.</p>
+          <a href="/contact/" class="btn">اطلب الآن</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="section-kicker">أسئلة شائعة</span>
+          <h2>أسئلة شائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>هل أدفع عمولة على كل طلب؟</summary>
+            <p>لا لي ولا لأي منصة. فقط مزوّدو الدفع مثل PayPal أو Stripe يأخذون رسومهم المعتادة على كل دفعة. أما الدفع نقداً عند الاستلام فبلا رسوم.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>من يهتم بالشروط العامة وسياسة الإلغاء؟</summary>
+            <p>يجب أن تأتي النصوص القانونية للمتاجر من مزوّد متخصص يحدّثها عند تغيّر القوانين. أنا أضيفها إلى المتجر وأضبط البيانات الإلزامية مثل الأسعار شاملة الضريبة وتكاليف الشحن وزر الطلب بشكل صحيح. وهذا لا يغني عن استشارة قانونية.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>ماذا عن الاستضافة والتحديثات؟</summary>
+            <p>متاحة عند الطلب ابتداءً من 49 € شهرياً. يحتاج المتجر إلى تحديثات منتظمة لـ WordPress وWooCommerce والإضافات حتى يعمل بأمان وتعمل المدفوعات. وأنا أهتم بذلك.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل أستطيع تعديل المنتجات بنفسي؟</summary>
+            <p>نعم. بعد التدريب يمكنك تعديل الأسعار والصور وإضافة منتجات جديدة بنفسك. وإذا فضّلت ألا تفعل ذلك، أتولاه أنا.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>لمن يعود النطاق (الدومين)؟</summary>
+            <p>النطاق غير مشمول في الباقة. الأفضل أن يكون مسجّلاً باسمك حتى يكون ملكك. وأساعدك بكل سرور في التسجيل.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل الاستشارة متاحة بالعربية؟</summary>
+            <p>نعم. الاستشارة بالعربية والألمانية، أما المتجر نفسه فيكون بالألمانية حتى يفهم زبائنك في ألمانيا كل شيء.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">تواصل</span>
+          <h2>هل تريد متجرك الخاص؟</h2>
+          <p>اكتب لي باختصار ماذا تريد أن تبيع، وسأعود إليك باقتراح واضح.</p>
+        </div>
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">اطلب متجرك</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">nimcode</div>
+        <p>مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/ar/websites/">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/">مطاعم</a>
+        <a href="/demo/">عرض تجريبي</a>
+        <a href="/ratgeber/">نصائح</a>
+        <a href="/ar/#portfolio">أعمالنا</a>
+        <a href="/contact/">تواصل</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">سياسة الخصوصية</a>
+        <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© nimcode</span>
+    </div>
+  </footer>
+
+  <a href="/contact/" class="floating-cta">اطلب مشروعك</a>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>

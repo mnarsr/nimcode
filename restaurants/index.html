@@ -28,6 +28,9 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="canonical" href="https://nimcode.de/restaurants/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/restaurants/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/restaurants/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/restaurants/">
   <link rel="stylesheet" href="/css/style.css?v=20261122">
   <link rel="stylesheet" href="/css/motion.css?v=20261121">
 
@@ -72,18 +75,18 @@
       <button id="menuToggle" class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="siteMenu">☰</button>
 
       <nav class="nav-right" id="siteMenu" aria-label="Hauptnavigation">
-        <a href="/websites/" class="nav-link" data-de="Websites" data-en="Websites">Websites</a>
-        <a href="/onlineshop/" class="nav-link" data-de="Onlineshops" data-en="Online shops">Onlineshops</a>
-        <a href="/restaurants/" class="nav-link" data-de="Restaurants" data-en="Restaurants" aria-current="page">Restaurants</a>
-        <a href="/demo/" class="nav-link" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
-        <a href="/ratgeber/" class="nav-link" data-de="Ratgeber" data-en="Guides">Ratgeber</a>
-        <a href="/#services" class="nav-link" data-de="Leistungen" data-en="Services">Leistungen</a>
-        <a href="/#pricing" class="nav-link" data-de="Pakete" data-en="Packages">Pakete</a>
-        <a href="/#portfolio" class="nav-link" data-de="Portfolio" data-en="Portfolio">Portfolio</a>
+        <a href="/websites/" class="nav-link">Websites</a>
+        <a href="/onlineshop/" class="nav-link">Onlineshops</a>
+        <a href="/restaurants/" class="nav-link" aria-current="page">Restaurants</a>
+        <a href="/demo/" class="nav-link">Live-Demo</a>
+        <a href="/ratgeber/" class="nav-link">Ratgeber</a>
+        <a href="/#services" class="nav-link">Leistungen</a>
+        <a href="/#pricing" class="nav-link">Pakete</a>
+        <a href="/#portfolio" class="nav-link">Portfolio</a>
 
-        <button id="langToggle" class="nav-btn" type="button" aria-label="Sprache wechseln">EN</button>
+        <a class="nav-btn lang-switch" href="/ar/restaurants/" hreflang="ar" lang="ar" title="العربية">عربي</a>
         <button id="themeToggle" class="nav-btn" type="button" aria-label="Dark Mode umschalten" aria-pressed="false">🌙</button>
-        <a href="/contact/" class="cta" data-de="Projekt anfragen" data-en="Request project">Projekt anfragen</a>
+        <a href="/contact/" class="cta">Projekt anfragen</a>
       </nav>
     </div>
   </header>
@@ -93,23 +96,21 @@
       <div class="gradient-bg" aria-hidden="true"></div>
       <div class="container split">
         <div class="hero-text">
-          <span class="eyebrow" data-de="Für Restaurants" data-en="For restaurants">Für Restaurants</span>
-          <h1 data-de="Online bestellen lassen, ohne Provision. Bis zum Bon in der Küche."
-              data-en="Take online orders without commission. All the way to the receipt in your kitchen.">
+          <span class="eyebrow">Für Restaurants</span>
+          <h1>
             Online bestellen lassen, ohne Provision. Bis zum Bon in der Küche.
           </h1>
-          <p data-de="Nimcode Order ist Ihre eigene Bestellseite mit WordPress und WooCommerce. Nimcode-KDS läuft auf dem Kassen-PC, meldet jede neue Bestellung mit Alarm und druckt den Bon auf Ihrem Thermodrucker."
-             data-en="Nimcode Order is your own ordering site built on WordPress and WooCommerce. Nimcode-KDS runs on your cash register PC, sounds an alarm for every new order and prints the receipt on your thermal printer.">
+          <p>
             Nimcode Order ist Ihre eigene Bestellseite mit WordPress und WooCommerce. Nimcode-KDS läuft auf dem Kassen-PC, meldet jede neue Bestellung mit Alarm und druckt den Bon auf Ihrem Thermodrucker.
           </p>
           <div class="hero-actions">
-            <a href="/demo/" class="btn" data-de="Live-Demo ansehen" data-en="View live demo">Live-Demo ansehen</a>
-            <a href="/contact/" class="btn btn-secondary" data-de="Demo anfragen" data-en="Request a demo">Demo anfragen</a>
+            <a href="/demo/" class="btn">Live-Demo ansehen</a>
+            <a href="/contact/" class="btn btn-secondary">Demo anfragen</a>
           </div>
           <div class="hero-points">
-            <span data-de="Eigene Bestellseite" data-en="Your own ordering site">Eigene Bestellseite</span>
-            <span data-de="Alarm & Bon-Druck" data-en="Alarm &amp; receipt printing">Alarm & Bon-Druck</span>
-            <span data-de="Persönliche Einrichtung" data-en="Personal setup">Persönliche Einrichtung</span>
+            <span>Eigene Bestellseite</span>
+            <span>Alarm & Bon-Druck</span>
+            <span>Persönliche Einrichtung</span>
           </div>
         </div>
 
@@ -122,29 +123,26 @@
     <section class="section" id="ablauf">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker" data-de="Ablauf" data-en="How it works">Ablauf</span>
-          <h2 data-de="Von der Bestellung bis zum Bon, ganz automatisch" data-en="From order to receipt, fully automatic">Von der Bestellung bis zum Bon, ganz automatisch</h2>
+          <span class="section-kicker">Ablauf</span>
+          <h2>Von der Bestellung bis zum Bon, ganz automatisch</h2>
         </div>
 
         <div class="steps">
           <article class="step">
-            <h3 data-de="Gast bestellt direkt bei Ihnen" data-en="Guest orders directly from you">Gast bestellt direkt bei Ihnen</h3>
-            <p data-de="Auf Ihrer Website wählt der Gast Gericht, Größe und Extras, dann Lieferung oder Abholung. Ohne Seitenreload, schnell auf dem Handy."
-               data-en="On your website the guest picks the dish, size and extras, then delivery or pickup. No page reloads, fast on mobile.">
+            <h3>Gast bestellt direkt bei Ihnen</h3>
+            <p>
               Auf Ihrer Website wählt der Gast Gericht, Größe und Extras, dann Lieferung oder Abholung. Ohne Seitenreload, schnell auf dem Handy.
             </p>
           </article>
           <article class="step">
-            <h3 data-de="Nimcode Order nimmt an" data-en="Nimcode Order receives it">Nimcode Order nimmt an</h3>
-            <p data-de="Die Bestellung landet in WooCommerce, mit allen Optionen, Kommentaren und der Wunschzeit. Im Admin sehen Sie Umsatz und Top-Gerichte."
-               data-en="The order lands in WooCommerce with all options, comments and the requested time. In the admin you see revenue and top dishes.">
+            <h3>Nimcode Order nimmt an</h3>
+            <p>
               Die Bestellung landet in WooCommerce, mit allen Optionen, Kommentaren und der Wunschzeit. Im Admin sehen Sie Umsatz und Top-Gerichte.
             </p>
           </article>
           <article class="step">
-            <h3 data-de="Nimcode-KDS alarmiert und druckt" data-en="Nimcode-KDS alerts and prints">Nimcode-KDS alarmiert und druckt</h3>
-            <p data-de="Auf dem Kassen-PC ertönt der Alarm, die Bestellung erscheint groß auf dem Touchscreen. Ein Tipp, und der Bon kommt aus dem Drucker."
-               data-en="The alarm sounds on the cash register PC and the order appears large on the touchscreen. One tap and the receipt comes out of the printer.">
+            <h3>Nimcode-KDS alarmiert und druckt</h3>
+            <p>
               Auf dem Kassen-PC ertönt der Alarm, die Bestellung erscheint groß auf dem Touchscreen. Ein Tipp, und der Bon kommt aus dem Drucker.
             </p>
           </article>
@@ -156,30 +154,30 @@
       <div class="container">
         <div class="section-intro">
           <span class="section-kicker">Nimcode Order</span>
-          <h2 data-de="Die Bestellseite für Ihre Gäste" data-en="The ordering site for your guests">Die Bestellseite für Ihre Gäste</h2>
+          <h2>Die Bestellseite für Ihre Gäste</h2>
         </div>
 
         <div class="shots-row shots-row-wide">
           <figure class="shot" style="--r:.671">
             <img src="/img/options.webp" width="560" height="835" loading="lazy" alt="Auswahl von Größe, Extras und Soßen für eine Pizza">
-            <figcaption data-de="Größe, Extras und Soßen, mit Aufpreis" data-en="Size, extras and sauces, with surcharge">Größe, Extras und Soßen, mit Aufpreis</figcaption>
+            <figcaption>Größe, Extras und Soßen, mit Aufpreis</figcaption>
           </figure>
           <figure class="shot" style="--r:.555">
             <img src="/img/cart.webp" width="494" height="890" loading="lazy" alt="Warenkorb mit gewählten Extras, Anmerkung und Lieferung/Abholung">
-            <figcaption data-de="Warenkorb mit Anmerkung pro Artikel" data-en="Cart with a note per item">Warenkorb mit Anmerkung pro Artikel</figcaption>
+            <figcaption>Warenkorb mit Anmerkung pro Artikel</figcaption>
           </figure>
           <figure class="shot" style="--r:.823">
             <img src="/img/checkout.webp" width="790" height="960" loading="lazy" alt="Kurzer Checkout mit Abholadresse, Abholzeit und Barzahlung">
-            <figcaption data-de="Kurzer Checkout mit Abholzeit" data-en="Short checkout with pickup time">Kurzer Checkout mit Abholzeit</figcaption>
+            <figcaption>Kurzer Checkout mit Abholzeit</figcaption>
           </figure>
         </div>
 
         <ul class="check-list">
-          <li data-de="Bedienung ohne Seitenreload: Speisekarte, Warenkorb und Optionen" data-en="No page reloads: menu, cart and options">Bedienung ohne Seitenreload: Speisekarte, Warenkorb und Optionen</li>
-          <li data-de="Flexible Optionsgruppen: Größen, Extras und Soßen mit Aufpreis, auch für jede Variante einzeln" data-en="Flexible option groups: sizes, extras and sauces with surcharge, also per variant">Flexible Optionsgruppen: Größen, Extras und Soßen mit Aufpreis, auch für jede Variante einzeln</li>
-          <li data-de="Lieferung oder Abholung, Liefergebiet und Mindestbestellwert nach Postleitzahl" data-en="Delivery or pickup, delivery area and minimum order by postcode">Lieferung oder Abholung, Liefergebiet und Mindestbestellwert nach Postleitzahl</li>
-          <li data-de="Normalpreis bei Lieferung, Angebotspreis bei Abholung (einstellbar)" data-en="Regular price for delivery, special price for pickup (configurable)">Normalpreis bei Lieferung, Angebotspreis bei Abholung (einstellbar)</li>
-          <li data-de="Kategorienleiste oben, Wunschzeit im Checkout, Öffnungszeiten und Bestellpause per Klick" data-en="Category bar on top, requested time at checkout, opening hours and order pause with one click">Kategorienleiste oben, Wunschzeit im Checkout, Öffnungszeiten und Bestellpause per Klick</li>
+          <li>Bedienung ohne Seitenreload: Speisekarte, Warenkorb und Optionen</li>
+          <li>Flexible Optionsgruppen: Größen, Extras und Soßen mit Aufpreis, auch für jede Variante einzeln</li>
+          <li>Lieferung oder Abholung, Liefergebiet und Mindestbestellwert nach Postleitzahl</li>
+          <li>Normalpreis bei Lieferung, Angebotspreis bei Abholung (einstellbar)</li>
+          <li>Kategorienleiste oben, Wunschzeit im Checkout, Öffnungszeiten und Bestellpause per Klick</li>
         </ul>
       </div>
     </section>
@@ -187,18 +185,18 @@
     <section class="section" id="verwaltung">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker" data-de="Verwaltung" data-en="Administration">Verwaltung</span>
-          <h2 data-de="Einfach einzustellen, übersichtlich im WordPress-Admin" data-en="Easy to configure, clear in the WordPress admin">Einfach einzustellen, übersichtlich im WordPress-Admin</h2>
+          <span class="section-kicker">Verwaltung</span>
+          <h2>Einfach einzustellen, übersichtlich im WordPress-Admin</h2>
         </div>
 
         <div class="split split-wide">
           <figure class="shot">
             <img src="/img/dashboard.webp" width="1600" height="764" loading="lazy" alt="Dashboard mit Bestellungen, Umsatz, Durchschnittswert und stärkstem Gericht">
-            <figcaption data-de="Dashboard: Umsatz, stärkstes Gericht, Bestellungen nach Uhrzeit" data-en="Dashboard: revenue, top dish, orders by hour">Dashboard: Umsatz, stärkstes Gericht, Bestellungen nach Uhrzeit</figcaption>
+            <figcaption>Dashboard: Umsatz, stärkstes Gericht, Bestellungen nach Uhrzeit</figcaption>
           </figure>
           <figure class="shot">
             <img src="/img/settings.webp" width="1600" height="1212" loading="lazy" alt="Einstellungen: Abholadresse, Preise für Lieferung und Abholung, Zeiten, Zahlung">
-            <figcaption data-de="Einstellungen: Adresse, Preise, Zeiten, Zahlung" data-en="Settings: address, prices, times, payment">Einstellungen: Adresse, Preise, Zeiten, Zahlung</figcaption>
+            <figcaption>Einstellungen: Adresse, Preise, Zeiten, Zahlung</figcaption>
           </figure>
         </div>
       </div>
@@ -208,74 +206,69 @@
       <div class="container">
         <div class="section-intro">
           <span class="section-kicker">Nimcode-KDS</span>
-          <h2 data-de="Die Kassen-App: nichts geht mehr unter" data-en="The cash register app: no order gets lost">Die Kassen-App: nichts geht mehr unter</h2>
+          <h2>Die Kassen-App: nichts geht mehr unter</h2>
         </div>
 
         <div class="shots-row shots-row-wide shots-row-stack">
           <figure class="shot" style="--r:2.18">
             <img src="/img/kds.webp" width="1600" height="734" loading="lazy" alt="Nimcode-KDS mit Bestellkarten für Abholung und Lieferung, Buttons Fertig, Löschen, Drucken">
-            <figcaption data-de="Bestellübersicht: Abholung und Lieferung farblich getrennt" data-en="Order overview: pickup and delivery color-coded">Bestellübersicht: Abholung und Lieferung farblich getrennt</figcaption>
+            <figcaption>Bestellübersicht: Abholung und Lieferung farblich getrennt</figcaption>
           </figure>
           <figure class="shot" style="--r:.504">
             <img src="/img/bon.webp" width="272" height="540" loading="lazy" alt="Vorschau eines Bons für den 80-mm-Thermodrucker">
-            <figcaption data-de="Bon für den Thermodrucker" data-en="Receipt for the thermal printer">Bon für den Thermodrucker</figcaption>
+            <figcaption>Bon für den Thermodrucker</figcaption>
           </figure>
         </div>
 
         <ul class="check-list">
-          <li data-de="Alarm bei jeder neuen Bestellung, mit Sound-Auswahl und „Gesehen“-Knopf pro Bestellung" data-en="Alarm for every new order, with sound choice and a “seen” button per order">Alarm bei jeder neuen Bestellung, mit Sound-Auswahl und „Gesehen“-Knopf pro Bestellung</li>
-          <li data-de="Bon-Druck auf dem 80-mm-Thermodrucker, mit Kopfzeile, Fußzeile und optionalem QR-Code für den Fahrer" data-en="Receipt printing on an 80 mm thermal printer, with header, footer and optional QR code for the driver">Bon-Druck auf dem 80-mm-Thermodrucker, mit Kopfzeile, Fußzeile und optionalem QR-Code für den Fahrer</li>
-          <li data-de="Extras, Artikelkommentare und Kundenhinweis stehen auf der Karte und auf dem Bon" data-en="Extras, item comments and customer note appear on the card and on the receipt">Extras, Artikelkommentare und Kundenhinweis stehen auf der Karte und auf dem Bon</li>
-          <li data-de="Für den Touchscreen gebaut: wischen, tippen, fertig" data-en="Built for touchscreens: swipe, tap, done">Für den Touchscreen gebaut: wischen, tippen, fertig</li>
+          <li>Alarm bei jeder neuen Bestellung, mit Sound-Auswahl und „Gesehen“-Knopf pro Bestellung</li>
+          <li>Bon-Druck auf dem 80-mm-Thermodrucker, mit Kopfzeile, Fußzeile und optionalem QR-Code für den Fahrer</li>
+          <li>Extras, Artikelkommentare und Kundenhinweis stehen auf der Karte und auf dem Bon</li>
+          <li>Für den Touchscreen gebaut: wischen, tippen, fertig</li>
         </ul>
-        <p class="page-note" data-de="Die App läuft unter Windows. Screenshots zeigen Testdaten, Kundendaten sind unkenntlich gemacht." data-en="The app runs on Windows. Screenshots show test data, customer data is blurred.">Die App läuft unter Windows. Screenshots zeigen Testdaten, Kundendaten sind unkenntlich gemacht.</p>
+        <p class="page-note">Die App läuft unter Windows. Screenshots zeigen Testdaten, Kundendaten sind unkenntlich gemacht.</p>
       </div>
     </section>
 
     <section class="section faq" id="faq">
       <div class="container faq-grid">
         <div>
-          <span class="section-kicker" data-de="FAQ" data-en="FAQ">FAQ</span>
-          <h2 data-de="Häufige Fragen" data-en="Frequently asked questions">Häufige Fragen</h2>
+          <span class="section-kicker">FAQ</span>
+          <h2>Häufige Fragen</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary data-de="Was brauche ich dafür?" data-en="What do I need?">Was brauche ich dafür?</summary>
-            <p data-de="Eine Website mit WordPress und WooCommerce (oder eine neue, die ich für Sie einrichte), einen Windows-PC an der Kasse und einen Thermodrucker, zum Beispiel einen 80-mm-Drucker per USB."
-               data-en="A website running WordPress and WooCommerce (or a new one that I set up for you), a Windows PC at the register and a thermal printer, for example an 80 mm USB printer.">
+            <summary>Was brauche ich dafür?</summary>
+            <p>
               Eine Website mit WordPress und WooCommerce (oder eine neue, die ich für Sie einrichte), einen Windows-PC an der Kasse und einen Thermodrucker, zum Beispiel einen 80-mm-Drucker per USB.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Kann ich beides auch einzeln nutzen?" data-en="Can I use each part separately?">Kann ich beides auch einzeln nutzen?</summary>
-            <p data-de="Die Kassen-App ist für die Zusammenarbeit mit Nimcode Order gebaut. Wie sich Ihr Betrieb am besten aufstellt, klären wir im Erstgespräch."
-               data-en="The cash register app is built to work with Nimcode Order. How your business is best set up, we clarify in an initial call.">
+            <summary>Kann ich beides auch einzeln nutzen?</summary>
+            <p>
               Die Kassen-App ist für die Zusammenarbeit mit Nimcode Order gebaut. Wie sich Ihr Betrieb am besten aufstellt, klären wir im Erstgespräch.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Wie bezahlen die Gäste?" data-en="How do guests pay?">Wie bezahlen die Gäste?</summary>
-            <p data-de="Barzahlung bei Lieferung oder Abholung ist immer möglich. Kartenzahlung vor Ort lässt sich in den Einstellungen anbieten."
-               data-en="Cash on delivery or pickup is always possible. Card payment on site can be enabled in the settings.">
+            <summary>Wie bezahlen die Gäste?</summary>
+            <p>
               Barzahlung bei Lieferung oder Abholung ist immer möglich. Kartenzahlung vor Ort lässt sich in den Einstellungen anbieten.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Was kostet das?" data-en="What does it cost?">Was kostet das?</summary>
-            <p data-de="Das hängt von Ihrer Ausgangslage ab: vorhandene Website, Umfang der Speisekarte, Einrichtung vor Ort. Schreiben Sie mir kurz, dann erhalten Sie ein festes Angebot."
-               data-en="It depends on your starting point: existing website, size of the menu, on-site setup. Send me a short message and you will get a fixed quote.">
+            <summary>Was kostet das?</summary>
+            <p>
               Das hängt von Ihrer Ausgangslage ab: vorhandene Website, Umfang der Speisekarte, Einrichtung vor Ort. Schreiben Sie mir kurz, dann erhalten Sie ein festes Angebot.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Gibt es eine Demo?" data-en="Is there a demo?">Gibt es eine Demo?</summary>
-            <p data-de="Ja. Fragen Sie eine Demo an, dann zeige ich Ihnen die Bestellseite, den Admin und die Kassen-App live mit Testdaten."
-               data-en="Yes. Request a demo and I will show you the ordering site, the admin and the cash register app live with test data.">
+            <summary>Gibt es eine Demo?</summary>
+            <p>
               Ja. Fragen Sie eine Demo an, dann zeige ich Ihnen die Bestellseite, den Admin und die Kassen-App live mit Testdaten.
             </p>
           </details>
@@ -286,15 +279,14 @@
     <section class="section contact-strip" id="contact">
       <div class="container contact-strip-inner">
         <div>
-          <span class="section-kicker" data-de="Kontakt" data-en="Contact">Kontakt</span>
-          <h2 data-de="Bereit für mehr Direktbestellungen?" data-en="Ready for more direct orders?">Bereit für mehr Direktbestellungen?</h2>
-          <p data-de="Lassen Sie uns kurz sprechen. Ich zeige Ihnen das System live und sage Ihnen ehrlich, ob es zu Ihrem Restaurant passt."
-             data-en="Let's talk briefly. I will show you the system live and tell you honestly whether it fits your restaurant.">
+          <span class="section-kicker">Kontakt</span>
+          <h2>Bereit für mehr Direktbestellungen?</h2>
+          <p>
             Lassen Sie uns kurz sprechen. Ich zeige Ihnen das System live und sage Ihnen ehrlich, ob es zu Ihrem Restaurant passt.
           </p>
         </div>
         <div class="contact-strip-actions">
-          <a href="/contact/" class="btn" data-de="Demo anfragen" data-en="Request a demo">Demo anfragen</a>
+          <a href="/contact/" class="btn">Demo anfragen</a>
         </div>
       </div>
     </section>
@@ -304,23 +296,23 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <div class="footer-logo">nimcode</div>
-        <p data-de="Web, Software und Automatisierung für moderne Unternehmen." data-en="Web, software, and automation for modern businesses.">Web, Software und Automatisierung für moderne Unternehmen.</p>
+        <p>Web, Software und Automatisierung für moderne Unternehmen.</p>
       </div>
 
       <div class="footer-links">
-        <a href="/websites/" data-de="Websites" data-en="Websites">Websites</a>
-        <a href="/onlineshop/" data-de="Onlineshops" data-en="Online shops">Onlineshops</a>
-        <a href="/restaurants/" data-de="Restaurants" data-en="Restaurants">Restaurants</a>
-        <a href="/demo/" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
-        <a href="/ratgeber/" data-de="Ratgeber" data-en="Guides">Ratgeber</a>
-        <a href="/#portfolio" data-de="Portfolio" data-en="Portfolio">Portfolio</a>
-        <a href="/contact/" data-de="Kontakt" data-en="Contact">Kontakt</a>
+        <a href="/websites/">Websites</a>
+        <a href="/onlineshop/">Onlineshops</a>
+        <a href="/restaurants/">Restaurants</a>
+        <a href="/demo/">Live-Demo</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/#portfolio">Portfolio</a>
+        <a href="/contact/">Kontakt</a>
       </div>
 
       <div class="footer-links">
         <a href="/impressum.html">Impressum</a>
         <a href="/datenschutz.html">Datenschutz</a>
-        <a href="#" id="cookieSettings" data-de="Cookie-Einstellungen" data-en="Cookie settings">Cookie-Einstellungen</a>
+        <a href="#" id="cookieSettings">Cookie-Einstellungen</a>
       </div>
 
       <div class="footer-links">
@@ -334,7 +326,7 @@
     </div>
   </footer>
 
-  <a href="/contact/" class="floating-cta" data-de="Demo anfragen" data-en="Request a demo">Demo anfragen</a>
+  <a href="/contact/" class="floating-cta">Demo anfragen</a>
 
   <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
     <p>
@@ -347,7 +339,7 @@
     </div>
   </div>
 
-  <script src="/js/app.js?v=20261122" defer></script>
+  <script src="/js/app.js?v=20261129" defer></script>
   <script src="/js/motion.js?v=20261121" defer></script>
   <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
 </body>

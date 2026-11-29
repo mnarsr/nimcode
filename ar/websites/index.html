@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>تصميم موقع إلكتروني لمشروعك في هامبورغ وباد برامشتيت | nimcode</title>
+  <meta name="description" content="مواقع إلكترونية للحرفيين والصالونات والعيادات والمحلات والجمعيات في هامبورغ وباد برامشتيت. ابتداءً من 590 €، استشارة بالعربية والألمانية.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="تصميم موقع إلكتروني لمشروعك في هامبورغ وباد برامشتيت | nimcode">
+  <meta property="og:description" content="مواقع إلكترونية للحرفيين والصالونات والعيادات والمحلات والجمعيات في هامبورغ وباد برامشتيت. ابتداءً من 590 €، استشارة بالعربية والألمانية.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/ar/websites/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ar/websites/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/websites/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/websites/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/websites/">
+  <link rel="stylesheet" href="/css/style.css?v=20261122">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261129">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Service",
+    "name":"Website für kleine Betriebe",
+    "serviceType":"Webdesign und Website-Erstellung",
+    "provider":{"@type":"ProfessionalService","name":"nimcode","url":"https://nimcode.de/"},
+    "areaServed":["Hamburg","Bad Bramstedt","Schleswig-Holstein"],
+    "offers":{"@type":"Offer","name":"Starter","price":"590","priceCurrency":"EUR","description":"Startseite, Impressum und Datenschutz. Domain nicht enthalten. Hosting und Updates auf Wunsch ab 29 €/Monat. Preis zzgl. MwSt."}
+  }
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="siteMenu">☰</button>
+
+      <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+        <a href="/ar/websites/" class="nav-link" aria-current="page">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/" class="nav-link">مطاعم</a>
+        <a href="/demo/" class="nav-link">عرض تجريبي</a>
+        <a href="/ratgeber/" class="nav-link">نصائح</a>
+        <a href="/ar/#services" class="nav-link">الخدمات</a>
+        <a href="/ar/#pricing" class="nav-link">الباقات</a>
+        <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+        <a class="nav-btn lang-switch" href="/websites/" hreflang="de" lang="de" title="Deutsch">DE</a>
+        <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+        <a href="/contact/" class="cta">اطلب مشروعك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="gradient-bg" aria-hidden="true"></div>
+      <div class="container split">
+        <div class="hero-text">
+          <span class="eyebrow">للمشاريع الصغيرة</span>
+          <h1>موقعك الإلكتروني. بتواصل شخصي، بوضوح، ومن منطقتك.</h1>
+          <p>للحرفيين والصالونات والعيادات والمحلات والجمعيات في هامبورغ وباد برامشتيت والمناطق المحيطة. أصمّم موقعك، وأشرح لك كل شيء بوضوح، وأهتم عند الطلب بالاستضافة والتحديثات. الاستشارة بالعربية والألمانية.</p>
+          <div class="hero-actions">
+            <a href="/contact/" class="btn">اطلب مشروعك</a>
+            <a href="#beispiel" class="btn btn-secondary">شاهد مثالاً</a>
+          </div>
+          <div class="hero-points">
+            <span>ابتداءً من 590 €</span>
+            <span>متابعة شخصية</span>
+            <span>العربية والألمانية</span>
+          </div>
+        </div>
+
+        <div class="device-stack" aria-label="مثال ELBHELFER على الكمبيوتر والجوال">
+          <figure class="device-desktop">
+            <img src="/img/elbhelfer-desktop.webp" width="800" height="600" alt="موقع ELBHELFER على الكمبيوتر" fetchpriority="high">
+          </figure>
+          <figure class="device-phone">
+            <img src="/img/elbhelfer-mobil.webp" width="375" height="812" alt="موقع ELBHELFER على الجوال مع أزرار الاتصال وواتساب والبريد">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="المجالات">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>الحرفيون</span>
+          <span>خدمات صيانة المباني</span>
+          <span>صالونات الحلاقة</span>
+          <span>التجميل والأظافر</span>
+          <span>العيادات</span>
+          <span>المحلات</span>
+          <span>الجمعيات والنوادي</span>
+          <span>مطاعم</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>الحرفيون</span>
+          <span>خدمات صيانة المباني</span>
+          <span>صالونات الحلاقة</span>
+          <span>التجميل والأظافر</span>
+          <span>العيادات</span>
+          <span>المحلات</span>
+          <span>الجمعيات والنوادي</span>
+          <span>مطاعم</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="fuer-wen">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">لمن</span>
+          <h2>ما يبحث عنه زبائنك في موقعك</h2>
+        </div>
+
+        <div class="industry-grid">
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🔧</span>
+            <h3>الحِرف وصيانة المباني</h3>
+            <p>الخدمات ومنطقة العمل وطلب عبر الاتصال أو واتساب، حتى وأنت في موقع العمل.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">✂️</span>
+            <h3>الحلاقة والتجميل</h3>
+            <p>الخدمات والأسعار وأوقات العمل وأسرع طريق لحجز موعد.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🩺</span>
+            <h3>العيادات</h3>
+            <p>أوقات الاستقبال والخدمات وطريقة الوصول، بشكل مقروء على الجوال.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🛍️</span>
+            <h3>المحلات</h3>
+            <p>التشكيلة وأوقات العمل والعنوان مع خريطة، حتى يجد الزبائن طريقهم إليك.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🏃</span>
+            <h3>الجمعيات والنوادي</h3>
+            <p>المواعيد والأشخاص المسؤولون و«انضم إلينا» في مكان واحد.</p>
+          </article>
+          <a class="card industry-card industry-link" href="/ar/restaurants/">
+            <span class="industry-icon" aria-hidden="true">🍕</span>
+            <h3>المطاعم ←</h3>
+            <p>مع نظام طلبات خاص وتطبيق كاشير، من دون عمولة لأي منصة.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="beispiel">
+      <div class="container split split-example">
+        <figure class="shot example-shot">
+          <img src="/img/elbhelfer-desktop.webp" width="800" height="600" loading="lazy" alt="الصفحة الرئيسية لـ ELBHELFER مع الشعار وأزرار التواصل">
+          <figcaption>ELBHELFER، هامبورغ: خدمات صيانة المباني والخدمات العامة</figcaption>
+        </figure>
+
+        <div>
+          <span class="section-kicker">مثال</span>
+          <h2>ELBHELFER: كل شيء في لمحة</h2>
+          <ul class="check-list example-facts">
+            <li>اتصال وواتساب وبريد إلكتروني في أعلى الصفحة، بلمسة واحدة</li>
+            <li>كل الخدمات بشكل واضح، من تنظيف المباني حتى النقل</li>
+            <li>معرض «لمحات من عملنا» بصور حقيقية</li>
+            <li>نموذج تواصل وصفحة Impressum وسياسة الخصوصية</li>
+          </ul>
+          <p class="section-cta hero-actions">
+            <a href="https://elb-helfer.de/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">شاهده مباشرة ↗</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ablauf">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">خطوات العمل</span>
+          <h2>موقعك الخاص في 4 خطوات</h2>
+        </div>
+
+        <div class="steps steps-4">
+          <article class="step">
+            <h3>محادثة قصيرة</h3>
+            <p>ما الذي تحتاجه فعلاً؟ بالعربية أو الألمانية، عبر الهاتف أو في مكان عملك.</p>
+          </article>
+          <article class="step">
+            <h3>التصميم المبدئي</h3>
+            <p>ترى مسبقاً كيف سيبدو موقعك، بما يناسب عملك.</p>
+          </article>
+          <article class="step">
+            <h3>التنفيذ</h3>
+            <p>بنصوصك وصورك. وإذا نقص شيء أساعدك في الصياغة.</p>
+          </article>
+          <article class="step">
+            <h3>النشر</h3>
+            <p>يصبح موقعك متاحاً على الإنترنت. وعند الطلب أتولى بعدها الاستضافة والتحديثات.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="paket">
+      <div class="container split split-package">
+        <div>
+          <span class="section-kicker">الباقة</span>
+          <h2>بداية واضحة، من دون مفاجآت</h2>
+          <p class="package-intro">لمعظم المشاريع الصغيرة تكفي باقة Starter. وإذا احتجت صفحات أكثر، فباقة Business هي الأنسب.</p>
+          <p class="section-cta hero-actions">
+            <a href="/ar/#pricing" class="btn btn-secondary">شاهد كل الباقات</a>
+          </p>
+        </div>
+
+        <article class="price-card highlight package-card">
+          <span class="price-badge">للمشاريع الصغيرة</span>
+          <h3>Starter</h3>
+          <p class="price">ابتداءً من 590 €</p>
+          <ul>
+            <li>3 صفحات: الرئيسية وصفحة Impressum وسياسة الخصوصية</li>
+            <li>مناسب للجوال والكمبيوتر</li>
+            <li>اتصال وواتساب وبريد إلكتروني بلمسة واحدة</li>
+            <li>قسم تواصل مع نموذج أو تواصل مباشر</li>
+          </ul>
+          <p class="package-note">النطاق (الدومين) غير مشمول. الاستضافة والتحديثات عند الطلب ابتداءً من 29 € شهرياً. الأسعار لا تشمل ضريبة القيمة المضافة.</p>
+          <a href="/contact/" class="btn">اطلب الآن</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="section-kicker">أسئلة شائعة</span>
+          <h2>أسئلة شائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>لمن يعود النطاق (الدومين)؟</summary>
+            <p>النطاق غير مشمول في الباقة. الأفضل أن يكون مسجّلاً باسمك حتى يكون ملكك. وأساعدك بكل سرور في التسجيل.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>ماذا عن التحديثات؟</summary>
+            <p>الاستضافة والتحديثات متاحة عند الطلب ابتداءً من 29 € شهرياً. عندها أهتم بأن يعمل الموقع بأمان، وأنفّذ التعديلات، مثل أوقات عمل أو خدمات جديدة.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل أحتاج إلى صور ونصوص خاصة بي؟</summary>
+            <p>الصور الحقيقية لعملك هي الأفضل دائماً. النصوص نكتبها معاً، ولا تحتاج أن تكون محترفاً.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل الاستشارة متاحة بالعربية؟</summary>
+            <p>نعم. الاستشارة بالعربية والألمانية، أما الموقع نفسه فيكون بالألمانية حتى يفهم زبائنك في ألمانيا كل شيء.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">تواصل</span>
+          <h2>هل تريد موقعك الخاص؟</h2>
+          <p>اكتب لي باختصار ما هو عملك، وسأعود إليك باقتراح واضح.</p>
+        </div>
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">اطلب مشروعك</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">nimcode</div>
+        <p>مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/ar/websites/">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+        <a href="/ar/restaurants/">مطاعم</a>
+        <a href="/demo/">عرض تجريبي</a>
+        <a href="/ratgeber/">نصائح</a>
+        <a href="/ar/#portfolio">أعمالنا</a>
+        <a href="/contact/">تواصل</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">سياسة الخصوصية</a>
+        <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© nimcode</span>
+    </div>
+  </footer>
+
+  <a href="/contact/" class="floating-cta">اطلب مشروعك</a>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
