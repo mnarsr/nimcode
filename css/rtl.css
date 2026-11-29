@@ -61,3 +61,25 @@ html[dir="ltr"] .lang-switch,
 html:not([dir]) .lang-switch{
   font-family:"Cairo", Inter, Arial, sans-serif;
 }
+
+/* Häkchen-Listen und Hinweisboxen spiegeln */
+html[dir="rtl"] .check-list li{
+  padding-left:0;
+  padding-right:30px;
+}
+
+html[dir="rtl"] .check-list li::before{
+  left:auto;
+  right:0;
+}
+
+html[dir="rtl"] .article-note{
+  border-left:0;
+  border-right:4px solid #8fd6c9;
+}
+
+/* Vorlagen bleiben Deutsch und laufen von links nach rechts */
+html[dir="rtl"] .prompt{
+  direction:ltr;
+  text-align:left;
+}
