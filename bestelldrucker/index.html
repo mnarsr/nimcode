@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>Online-Bestellungen automatisch drucken: Bondrucker für Restaurants | nimcode</title>
+  <meta name="description" content="Nimcode-KDS druckt Online-Bestellungen aus WooCommerce automatisch auf dem 80-mm-Thermodrucker, mit Alarm an der Kasse und QR-Code für den Fahrer. Für Restaurants und Lieferdienste in Hamburg und Bad Bramstedt.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="Online-Bestellungen automatisch drucken: Bondrucker für Restaurants | nimcode">
+  <meta property="og:description" content="Nimcode-KDS druckt Online-Bestellungen aus WooCommerce automatisch auf dem 80-mm-Thermodrucker, mit Alarm an der Kasse und QR-Code für den Fahrer. Für Restaurants und Lieferdienste in Hamburg und Bad Bramstedt.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/bestelldrucker/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/bestelldrucker/">
+  <link rel="stylesheet" href="/css/style.css?v=20261122">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"SoftwareApplication",
+        "name":"Nimcode-KDS",
+        "applicationCategory":"BusinessApplication",
+        "operatingSystem":"Windows",
+        "description":"Bestell- und Druckprogramm für Restaurants: zeigt neue WooCommerce-Online-Bestellungen mit Alarm am Kassen-PC an und druckt Bons auf dem 80-mm-Thermodrucker, optional mit QR-Code für den Fahrer.",
+        "publisher":{"@type":"Organization","name":"nimcode","url":"https://nimcode.de/"},
+        "url":"https://nimcode.de/bestelldrucker/"
+      },
+      {
+        "@type":"Service",
+        "name":"Bondrucker und Bestell-Display für Online-Bestellungen",
+        "provider":{"@type":"ProfessionalService","name":"nimcode","url":"https://nimcode.de/"},
+        "areaServed":["Hamburg","Bad Bramstedt","Schleswig-Holstein"],
+        "availableLanguage":["de","ar"]
+      },
+      {
+        "@type":"FAQPage",
+        "mainEntity":[
+          {"@type":"Question","name":"Was brauche ich für Nimcode-KDS?","acceptedAnswer":{"@type":"Answer","text":"Eine Website mit WordPress und WooCommerce, einen Windows-PC an der Kasse und einen 80-mm-Thermodrucker per USB."}},
+          {"@type":"Question","name":"Ersetzt Nimcode-KDS meine Registrierkasse?","acceptedAnswer":{"@type":"Answer","text":"Nein. Nimcode-KDS zeigt Online-Bestellungen an und druckt Bons für Küche und Fahrer. Die Kasse für die Abrechnung bleibt wie gewohnt."}},
+          {"@type":"Question","name":"Zahle ich Provision pro Bestellung?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Bestellungen kommen von der eigenen Website, nicht von einer Lieferplattform."}}
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a href="/" class="logo" aria-label="nimcode Startseite">nimcode</a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="siteMenu">☰</button>
+
+      <nav class="nav-right" id="siteMenu" aria-label="Hauptnavigation">
+        <a href="/websites/" class="nav-link">Websites</a>
+        <a href="/onlineshop/" class="nav-link">Onlineshops</a>
+        <a href="/restaurants/" class="nav-link">Restaurants</a>
+        <a href="/demo/" class="nav-link">Live-Demo</a>
+        <a href="/ratgeber/" class="nav-link">Ratgeber</a>
+        <a href="/#services" class="nav-link">Leistungen</a>
+        <a href="/#pricing" class="nav-link">Pakete</a>
+        <a href="/#portfolio" class="nav-link">Portfolio</a>
+
+        <a class="nav-btn lang-switch" href="/ar/restaurants/" hreflang="ar" lang="ar" title="العربية">عربي</a>
+        <button id="themeToggle" class="nav-btn" type="button" aria-label="Dark Mode umschalten" aria-pressed="false">🌙</button>
+        <a href="/contact/" class="cta">Projekt anfragen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="gradient-bg" aria-hidden="true"></div>
+      <div class="container split">
+        <div class="hero-text">
+          <span class="eyebrow">Bondrucker für Online-Bestellungen</span>
+          <h1>Bestellungen automatisch drucken. Mit Alarm an der Kasse.</h1>
+          <p>Nimcode-KDS ist ein Bestell- und Druckprogramm für Restaurants, Imbisse und Lieferdienste mit eigener WooCommerce-Bestellseite. Jede neue Online-Bestellung erscheint sofort auf dem Kassen-PC, ein Alarm ertönt, und der Bon kommt mit einem Tipp aus dem 80-mm-Thermodrucker. Für Hamburg, Bad Bramstedt und Umgebung, Beratung auf Deutsch und Arabisch.</p>
+          <div class="hero-actions">
+            <a href="/contact/" class="btn">Demo anfragen</a>
+            <a href="/restaurants/" class="btn btn-secondary">Komplettes Bestellsystem</a>
+          </div>
+          <div class="hero-points">
+            <span>Keine Provision</span>
+            <span>80-mm-Thermodrucker</span>
+            <span>Deutsch &amp; Arabisch</span>
+          </div>
+        </div>
+
+        <figure class="shot example-shot">
+          <img src="/img/kds.webp" width="1600" height="734" fetchpriority="high" alt="Nimcode-KDS auf dem Kassen-PC: Bestellkarten für Abholung und Lieferung mit Buttons Fertig, Löschen und Drucken">
+          <figcaption>Nimcode-KDS mit Testdaten: Abholung und Lieferung farblich getrennt</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="funktionen">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">Funktionen</span>
+          <h2>Was Nimcode-KDS an der Kasse macht</h2>
+        </div>
+
+        <div class="industry-grid">
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🔔</span>
+            <h3>Alarm bei jeder Bestellung</h3>
+            <p>Mit Sound-Auswahl und „Gesehen“-Knopf pro Bestellung. So geht keine Online-Bestellung unter, auch wenn es im Laden laut ist.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🖨️</span>
+            <h3>Bon auf dem Thermodrucker</h3>
+            <p>80-mm-Thermodrucker per USB. Kopfzeile mit Restaurantname, Fußzeile mit Adresse und Öffnungszeiten, Schriftgröße einstellbar.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🛵</span>
+            <h3>QR-Code für den Fahrer</h3>
+            <p>Optional auf dem Liefer-Bon: scannen, und Google Maps öffnet die Kundenadresse.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">🧾</span>
+            <h3>Extras und Hinweise</h3>
+            <p>Größe, Extras, Kommentare pro Artikel und der Hinweis des Kunden stehen auf der Karte und auf dem Bon.</p>
+          </article>
+          <article class="card industry-card">
+            <span class="industry-icon" aria-hidden="true">👆</span>
+            <h3>Für den Touchscreen</h3>
+            <p>Wischen, tippen, fertig. Lieferung und Abholung farblich getrennt, erledigte Bestellungen bleiben als „Fertig“ sichtbar.</p>
+          </article>
+          <a class="card industry-card industry-link" href="/restaurants/">
+            <span class="industry-icon" aria-hidden="true">🍕</span>
+            <h3>Mit Bestellseite →</h3>
+            <p>Zusammen mit Nimcode Order, der eigenen Bestellseite für Ihr Restaurant, ohne Plattform-Provision.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bon">
+      <div class="container split split-example">
+        <figure class="shot example-shot" style="max-width:320px;justify-self:center">
+          <img src="/img/bon.webp" width="272" height="540" loading="lazy" alt="Vorschau eines Liefer-Bons für den 80-mm-Thermodrucker mit Bestellung, Adresse und Summe">
+          <figcaption>Bon-Vorschau mit Testdaten</figcaption>
+        </figure>
+        <div>
+          <span class="section-kicker">So läuft es</span>
+          <h2>Von der Online-Bestellung zum Bon</h2>
+          <ol class="check-list example-facts">
+            <li>Der Gast bestellt auf Ihrer Website (WooCommerce).</li>
+            <li>Nimcode-KDS holt die neue Bestellung automatisch ab.</li>
+            <li>Der Alarm ertönt, die Bestellung erscheint groß auf dem Bildschirm.</li>
+            <li>Ein Tipp auf „Drucken“, und der Bon kommt aus dem Thermodrucker.</li>
+          </ol>
+          <p class="package-note">Der Bestellstatus auf Ihrer Website wird dabei nicht verändert.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="section-kicker">FAQ</span>
+          <h2>Häufige Fragen</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Was brauche ich für Nimcode-KDS?</summary>
+            <p>Eine Website mit WordPress und WooCommerce, einen Windows-PC an der Kasse (gern mit Touchscreen) und einen 80-mm-Thermodrucker per USB. Wenn Sie noch keine Bestellseite haben, richte ich Nimcode Order für Sie ein.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Funktioniert es mit meiner bestehenden WooCommerce-Seite?</summary>
+            <p>Nimcode-KDS liest Bestellungen über die WooCommerce-Schnittstelle, auch mit Extras und Artikelkommentaren. Ob Ihre Seite passt, prüfe ich vorab kostenlos, zum Beispiel wenn Sie bisher ein anderes Bestell-Plugin genutzt haben.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Ersetzt Nimcode-KDS meine Registrierkasse?</summary>
+            <p>Nein. Nimcode-KDS zeigt Online-Bestellungen an und druckt Bons für Küche und Fahrer. Ihre Kasse für die Abrechnung bleibt wie gewohnt.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Zahle ich Provision pro Bestellung?</summary>
+            <p>Nein. Die Bestellungen kommen von Ihrer eigenen Website, nicht von einer Lieferplattform.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Was kostet das?</summary>
+            <p>Das hängt von Ihrer Ausgangslage ab: vorhandene Website, Drucker, Einrichtung vor Ort. Schreiben Sie mir kurz, dann erhalten Sie ein festes Angebot.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Gibt es eine Demo?</summary>
+            <p>Ja. Ich zeige Ihnen Bestellseite und Nimcode-KDS live mit Testdaten, auf Deutsch oder Arabisch.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">Kontakt</span>
+          <h2>Online-Bestellungen nie mehr verpassen?</h2>
+          <p>Schreiben Sie mir kurz, wie Sie heute Bestellungen annehmen. Ich sage Ihnen ehrlich, ob Nimcode-KDS zu Ihrem Betrieb passt.</p>
+        </div>
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">Demo anfragen</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">nimcode</div>
+        <p>Web, Software und Automatisierung für moderne Unternehmen.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/websites/">Websites</a>
+        <a href="/onlineshop/">Onlineshops</a>
+        <a href="/restaurants/">Restaurants</a>
+        <a href="/demo/">Live-Demo</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/#portfolio">Portfolio</a>
+        <a href="/contact/">Kontakt</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">Datenschutz</a>
+        <a href="#" id="cookieSettings">Cookie-Einstellungen</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© nimcode</span>
+    </div>
+  </footer>
+
+  <a href="/contact/" class="floating-cta">Projekt anfragen</a>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+    <p>
+      Diese Website verwendet Cookies für Analysezwecke.
+      <a href="/datenschutz.html">Mehr erfahren</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">Ablehnen</button>
+      <button type="button" id="acceptCookies">Akzeptieren</button>
+    </div>
+  </div>
+
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
