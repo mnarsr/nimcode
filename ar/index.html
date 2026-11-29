@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="msvalidate.01" content="9C1854512252980C868C134B0EEB48AB" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <title>مواقع إلكترونية ومتاجر وأنظمة طلبات للمحلات والمطاعم في هامبورغ | nimcode</title>
+  <meta name="description" content="مواقع إلكترونية ومتاجر أونلاين وأنظمة طلبات للمطاعم والمحلات الصغيرة في هامبورغ وباد برامشتيت والمناطق المحيطة. استشارة بالعربية والألمانية. الباقات ابتداءً من 590 €.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="مواقع إلكترونية ومتاجر وأنظمة طلبات للمحلات والمطاعم في هامبورغ | nimcode">
+  <meta
+    property="og:description"
+    content="مواقع إلكترونية ومتاجر أونلاين وأنظمة طلبات للمطاعم والمحلات الصغيرة في هامبورغ وباد برامشتيت والمناطق المحيطة. استشارة بالعربية والألمانية. الباقات ابتداءً من 590 €."
+  >
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimcode.de/ar/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مواقع إلكترونية ومتاجر وأنظمة طلبات للمحلات والمطاعم في هامبورغ | nimcode">
+  <meta
+    name="twitter:description"
+    content="مواقع إلكترونية ومتاجر أونلاين وأنظمة طلبات للمطاعم والمحلات الصغيرة في هامبورغ وباد برامشتيت والمناطق المحيطة. استشارة بالعربية والألمانية. الباقات ابتداءً من 590 €."
+  >
+  <meta name="twitter:image" content="https://nimcode.de/og-image.jpg">
+
+  <link rel="canonical" href="https://nimcode.de/ar/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/">
+  <link rel="preload" href="/css/style.css?v=20261122" as="style">
+  <link rel="preload" href="/js/app.js?v=20261129" as="script">
+  <link rel="stylesheet" href="/css/style.css?v=20261122">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+  <link rel="preload" href="/fonts/cairo-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/rtl.css?v=20261129">
+
+  <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"nimcode",
+  "url":"https://nimcode.de/",
+  "logo":"https://nimcode.de/logo.png",
+  "description":"Websites, Online-Bestellsysteme, Kassen-Tools und Automatisierung für kleine Betriebe und Restaurants in Hamburg, Bad Bramstedt und Umgebung.",
+  "areaServed":["Hamburg","Bad Bramstedt","Schleswig-Holstein"],
+  "knowsLanguage":["de","ar"],
+  "founder":{"@type":"Person","name":"Manar Sras"},
+  "sameAs":[
+    "https://www.linkedin.com/in/manar-sras/",
+    "https://www.xing.com/profile/Manar_Sras/",
+    "https://www.facebook.com/profile.php?id=61596058203556",
+    "https://www.instagram.com/nimcode.it/"
+  ]
+}
+  </script>
+<script>
+  window.loadGA = function () {
+    if (window.__gaLoaded) return;
+    window.__gaLoaded = true;
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+    document.head.appendChild(script);
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-BBJQE9YXKF');
+  };
+</script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <main>
+    <header class="header glass">
+      <div class="container nav">
+        <a href="/ar/" class="logo" aria-label="nimcode الصفحة الرئيسية">nimcode</a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="siteMenu"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-right" id="siteMenu" aria-label="القائمة الرئيسية">
+          <a href="/ar/websites/" class="nav-link">مواقع إلكترونية</a>
+        <a href="/ar/onlineshop/" class="nav-link">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/" class="nav-link">مطاعم</a>
+          <a href="/demo/" class="nav-link">عرض تجريبي</a>
+          <a href="/ratgeber/" class="nav-link">نصائح</a>
+          <a href="/ar/#services" class="nav-link">الخدمات</a>
+          <a href="/ar/#pricing" class="nav-link">الباقات</a>
+          <a href="/ar/#portfolio" class="nav-link">أعمالنا</a>
+
+          <a class="nav-btn lang-switch" href="/" hreflang="de" lang="de" title="Deutsch">DE</a>
+          <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">🌙</button>
+          <a href="/contact/" class="cta">اطلب مشروعك</a>
+        </nav>
+      </div>
+    </header>
+
+<section class="hero section">
+  <div class="gradient-bg" aria-hidden="true"></div>
+
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span
+        class="eyebrow"
+      >مواقع · أنظمة طلبات · أتمتة</span>
+
+      <h1
+      >نظام طلبات وموقع إلكتروني وتطبيق كاشير لمطعمك.</h1>
+
+      <p
+      >تصمّم nimcode مواقع إلكترونية وأنظمة طلبات وحلول أتمتة للمطاعم والمحلات المحلية: بتواصل شخصي، بسرعة، ومن دون عمولة لأي منصة.</p>
+
+      <div class="hero-actions">
+        <a
+          href="/ar/restaurants/"
+          class="btn"
+        >اطّلع على حل المطاعم</a>
+
+        <a
+          href="/contact/"
+          class="btn btn-secondary"
+        >اطلب مشروعك</a>
+      </div>
+
+      <div class="hero-points">
+        <span>من دون عمولة لأي منصة</span>
+        <span>تنبيه وطباعة فاتورة</span>
+        <span>تجهيز شخصي</span>
+      </div>
+    </div>
+
+    <div class="hero-shots">
+      <figure class="shot hero-shot-main">
+        <img src="/img/menu.webp" width="1400" height="897" alt="صفحة طلبات Nimcode Order مع قائمة الطعام والتوصيل والاستلام" fetchpriority="high">
+      </figure>
+      <figure class="shot hero-shot-second">
+        <img src="/img/kds.webp" width="1600" height="734" alt="تطبيق الكاشير Nimcode-KDS مع الطلبات الواردة" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="المجالات">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>الحرفيون</span>
+          <span>خدمات صيانة المباني</span>
+          <span>صالونات الحلاقة</span>
+          <span>التجميل والأظافر</span>
+          <span>العيادات</span>
+          <span>المحلات</span>
+          <span>الجمعيات والنوادي</span>
+          <span>مطاعم</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>الحرفيون</span>
+          <span>خدمات صيانة المباني</span>
+          <span>صالونات الحلاقة</span>
+          <span>التجميل والأظافر</span>
+          <span>العيادات</span>
+          <span>المحلات</span>
+          <span>الجمعيات والنوادي</span>
+          <span>مطاعم</span>
+        </div>
+      </div>
+    </div>
+
+<section class="section" id="restaurants">
+  <div class="container">
+    <div class="section-intro">
+      <span class="section-kicker">للمطاعم</span>
+      <h2>طلبات مباشرة أكثر، عمولة أقل</h2>
+    </div>
+
+    <div class="shots-row">
+      <figure class="shot" style="--r:.671">
+        <img src="/img/options.webp" width="560" height="835" loading="lazy" alt="اختيار الحجم والإضافات والصلصات لبيتزا">
+        <figcaption>الحجم والإضافات والصلصات، مع سعر إضافي</figcaption>
+      </figure>
+      <figure class="shot" style="--r:.555">
+        <img src="/img/cart.webp" width="494" height="890" loading="lazy" alt="سلة مع الإضافات المختارة وملاحظة">
+        <figcaption>سلة مشتريات مع ملاحظة لكل صنف</figcaption>
+      </figure>
+      <figure class="shot" style="--r:.504">
+        <img src="/img/bon.webp" width="272" height="540" loading="lazy" alt="معاينة فاتورة للطابعة الحرارية 80 ملم">
+        <figcaption>فاتورة للطابعة الحرارية في المطبخ</figcaption>
+      </figure>
+    </div>
+
+    <div class="services services-3 restaurant-cards">
+      <article class="card service-card">
+        <h3>موقع إلكتروني وطلب أونلاين</h3>
+        <p>صفحة طلبات خاصة بك مع WooCommerce: يطلب الزبائن منك مباشرة، من دون عمولة لأي منصة.</p>
+      </article>
+      <article class="card service-card">
+        <h3>قائمة طعام QR</h3>
+        <p>قائمة طعام بلغتين عبر رمز QR، سريعة على الجوال، مع اتصال مباشر أو واتساب.</p>
+      </article>
+      <article class="card service-card">
+        <h3>Nimcode-KDS</h3>
+        <p>تطبيق كاشير لطلبات الموقع: تنبيه عند كل طلب جديد، طباعة الفاتورة على الطابعة الحرارية، وتشغيل باللمس.</p>
+      </article>
+    </div>
+
+    <p class="section-cta hero-actions">
+      <a href="/ar/restaurants/" class="btn">عرض كل التفاصيل</a>
+      <a href="/demo/" class="btn btn-secondary">شاهد العرض التجريبي</a>
+      <a href="/contact/" class="btn btn-secondary">اطلب عرضاً تجريبياً</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-intro">
+      <span class="section-kicker">الخدمات</span>
+      <h2>حلول رقمية للشركات الحديثة</h2>
+    </div>
+
+    <div class="services">
+      <article class="card service-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg class="icon-circle" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40"></circle>
+          </svg>
+
+          <svg class="icon-inner" viewBox="0 0 64 64">
+            <rect x="8" y="14" width="48" height="36" rx="4"></rect>
+            <line x1="8" y1="22" x2="56" y2="22"></line>
+            <circle cx="16" cy="18" r="1.5"></circle>
+            <circle cx="22" cy="18" r="1.5"></circle>
+            <circle cx="28" cy="18" r="1.5"></circle>
+          </svg>
+        </div>
+
+        <h3>تطوير المواقع</h3>
+        <p
+        >مواقع احترافية وصفحات هبوط وهوية رقمية تركّز على السرعة وسهولة الاستخدام وتحويل الزوار إلى زبائن.</p>
+      </article>
+
+      <article class="card service-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg class="icon-circle" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40"></circle>
+          </svg>
+
+          <svg class="icon-inner" viewBox="0 0 64 64">
+            <rect x="10" y="10" width="18" height="18" rx="3"></rect>
+            <rect x="36" y="10" width="18" height="18" rx="3"></rect>
+            <rect x="23" y="36" width="18" height="18" rx="3"></rect>
+          </svg>
+        </div>
+
+        <h3>البرمجيات</h3>
+        <p
+        >أدوات داخلية وتطبيقات ويب مخصّصة تحوّل العمليات إلى رقمية وتسهّل العمل اليومي.</p>
+      </article>
+
+      <article class="card service-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg class="icon-circle" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40"></circle>
+          </svg>
+
+          <svg class="icon-inner" viewBox="0 0 64 64">
+            <circle cx="32" cy="32" r="8"></circle>
+            <path d="M32 12v6M32 46v6M12 32h6M46 32h6M18 18l4 4M42 42l4 4M18 46l4-4M42 22l4-4"></path>
+          </svg>
+        </div>
+
+        <h3>الأتمتة</h3>
+        <p
+        >أتمتة ذكية للمهام المتكررة ونقل البيانات والعمليات الداخلية، بجهد يدوي أقل.</p>
+      </article>
+
+      <article class="card service-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg class="icon-circle" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40"></circle>
+          </svg>
+
+          <svg class="icon-inner" viewBox="0 0 64 64">
+            <circle cx="16" cy="40" r="4"></circle>
+            <circle cx="32" cy="20" r="4"></circle>
+            <circle cx="48" cy="40" r="4"></circle>
+            <line x1="16" y1="40" x2="32" y2="20"></line>
+            <line x1="32" y1="20" x2="48" y2="40"></line>
+          </svg>
+        </div>
+
+        <h3>استشارات تقنية</h3>
+        <p
+        >استشارة تقنية تراعي البنية وإمكانية التنفيذ والتوسّع وسهولة الصيانة على المدى الطويل.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-kicker">عن nimcode</span>
+          <h2
+          >قوي تقنياً، واضح بصرياً، وعملي في التنفيذ.</h2>
+          <p
+          >تجمع nimcode بين التصميم الحديث والفهم التقني. نركّز على حلول رقمية لا تبدو جميلة فقط، بل تعمل في الحياة اليومية وتبني الثقة ويمكن تطويرها بشكل سليم.</p>
+        </div>
+
+        <div class="about-cards">
+          <article class="mini-card">
+            <strong>البنية أولاً</strong>
+            <p
+            >تنظيم واضح للمعلومات وتنقّل سهل الفهم.</p>
+          </article>
+
+          <article class="mini-card">
+            <strong>الأداء في المقدمة</strong>
+            <p
+            >تحميل سريع، أقل قدر من الزوائد، وتجربة استخدام أفضل.</p>
+          </article>
+
+          <article class="mini-card">
+            <strong>قابل للتطوير بسهولة</strong>
+            <p
+            >كود وبنية يمكن صيانتهما وتوسيعهما على المدى الطويل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">الباقات</span>
+          <h2>بدايات واضحة لاحتياجات مختلفة</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price">ابتداءً من 590 €</p>
+            <ul>
+              <li>موقع من صفحة واحدة</li>
+              <li>نموذج تواصل</li>
+              <li>تصميم متجاوب</li>
+            </ul>
+            <a href="/contact/" class="btn">اطلب الآن</a>
+          </article>
+
+          <article class="price-card highlight">
+            <span class="price-badge">موصى به</span>
+            <h3>Business</h3>
+            <p class="price">ابتداءً من 1200 €</p>
+            <ul>
+              <li>موقع متعدد الصفحات</li>
+              <li>بنية مناسبة لمحركات البحث</li>
+              <li>تحسين الأداء</li>
+            </ul>
+            <a href="/contact/" class="btn">اطلب الآن</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Automation</h3>
+            <p class="price">حسب الطلب</p>
+            <ul>
+              <li>أتمتة العمليات</li>
+              <li>الربط والتكامل</li>
+              <li>استشارة</li>
+            </ul>
+            <a href="/contact/" class="btn">اطلب الآن</a>
+          </article>
+        </div>
+
+        <p class="price-note">جميع الأسعار لا تشمل ضريبة القيمة المضافة. الصيانة والاستضافة عند الطلب ابتداءً من 29 € شهرياً.</p>
+      </div>
+    </section>
+
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">أعمالنا</span>
+        <h2>أعمال مختارة</h2>
+      </div>
+
+      <div class="slider-controls">
+        <button
+          class="nav-btn portfolio-prev"
+          type="button"
+          aria-label="المشروع السابق"
+        >←</button>
+        <button
+          class="nav-btn portfolio-next"
+          type="button"
+          aria-label="المشروع التالي"
+        >→</button>
+      </div>
+    </div>
+
+    <div class="slider portfolio-slider" id="portfolioSlider">
+      <!-- 01 SENIORES -->
+      <a
+        class="portfolio-card"
+        href="https://seniores-pizza-pasta.de/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="portfolio-media seniores-preview" aria-hidden="true">
+          <div class="portfolio-overlay">
+            <span class="portfolio-status">مشروع منشور</span>
+            <span class="portfolio-type">موقع مطعم</span>
+          </div>
+        </div>
+
+        <div class="portfolio-content">
+          <span class="portfolio-label">01</span>
+
+          <strong>Seniores Pizza & Pasta</strong>
+
+          <p
+          >موقع رقمي لمطعم بقائمة طعام واضحة، مصمّم أساساً للجوال ويسهّل الاختيار.</p>
+
+          <div class="portfolio-tags">
+            <span>Restaurant</span>
+            <span>Menu UX</span>
+            <span>Mobile First</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 02 ELBHELFER -->
+      <a
+        class="portfolio-card"
+        href="https://elb-helfer.de/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="portfolio-media elbhelfer-preview" aria-hidden="true">
+          <div class="portfolio-overlay">
+            <span class="portfolio-status">مشروع منشور</span>
+            <span class="portfolio-type">موقع خدمات</span>
+          </div>
+        </div>
+
+        <div class="portfolio-content">
+          <span class="portfolio-label">02</span>
+
+          <strong>ELBHELFER</strong>
+
+          <p
+          >موقع حديث لشركة خدمات محلية يعرض الخدمات بوضوح مع إمكانية تواصل مباشر.</p>
+
+          <div class="portfolio-tags">
+            <span>Local Business</span>
+            <span>Landing Page</span>
+            <span>Lead Focus</span>
+          </div>
+        </div>
+      </a>
+ <!-- 02 MO LOGISTIK -->
+      <a
+        class="portfolio-card"
+        href="https://mokairologistik.de/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="portfolio-media mologistik-preview" aria-hidden="true">
+          <div class="portfolio-overlay">
+            <span class="portfolio-status">مشروع منشور</span>
+            <span class="portfolio-type">موقع خدمات</span>
+          </div>
+        </div>
+
+        <div class="portfolio-content">
+          <span class="portfolio-label">03</span>
+
+          <strong>MO-Logistik</strong>
+
+          <p
+          >موقع لشركة خدمات لوجستية يعرض الخدمات بوضوح مع طلب مباشر.</p>
+
+          <div class="portfolio-tags">
+            <span>Local Business</span>
+            <span>Landing Page</span>
+            <span>Lead Focus</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 03 ZEIDAN -->
+      <a
+        class="portfolio-card"
+        href="https://zeidanab.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="portfolio-media zeidan-preview" aria-hidden="true">
+          <div class="portfolio-overlay">
+            <span class="portfolio-status">مشروع منشور</span>
+            <span class="portfolio-type">التجارة الإلكترونية</span>
+          </div>
+        </div>
+
+        <div class="portfolio-content">
+          <span class="portfolio-label">04</span>
+
+          <strong>Zeidan AB</strong>
+
+          <p
+          >متجر إلكتروني منظّم بتشكيلة كبيرة وتنقّل واضح وعرض منتجات قابل للتوسّع.</p>
+
+          <div class="portfolio-tags">
+            <span>E-Commerce</span>
+            <span>Catalog</span>
+            <span>Scale</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 04 QR MENU -->
+      <a
+        class="portfolio-card"
+        href="https://menu.elbidigital.de/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="portfolio-media qrmenu-preview" aria-hidden="true">
+          <div class="portfolio-overlay">
+            <span class="portfolio-status">مشروع منشور</span>
+            <span class="portfolio-type">قائمة طعام QR</span>
+          </div>
+        </div>
+
+        <div class="portfolio-content">
+          <span class="portfolio-label">05</span>
+
+          <strong>QR Menu System</strong>
+
+          <p
+          >قائمة طعام QR مختصرة بلغتين للاستخدام السريع على الجوال، مع إجراءات مباشرة مثل واتساب أو الاتصال.</p>
+
+          <div class="portfolio-tags">
+            <span>QR</span>
+            <span>Bilingual</span>
+            <span>Fast Access</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="section-kicker">أسئلة شائعة</span>
+          <h2>أسئلة شائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>لمن تناسب nimcode؟</summary>
+            <p
+            >للشركات وأصحاب الأعمال الحرة والمشاريع التي تحتاج إلى حل رقمي حديث واحترافي ومنفّذ تقنياً بشكل سليم.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل توجد حلول مخصّصة أيضاً؟</summary>
+            <p
+            >نعم. إلى جانب الباقات الأساسية تنفّذ nimcode مواقع مخصّصة وأدوات داخلية وحلول أتمتة.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>كيف يسير التعاون؟</summary>
+            <p
+            >عادةً بمحادثة أولى قصيرة، ثم تنظيم واضح للمحتوى والمتطلبات، وبعدها التنفيذ مع مراجعة نهائية.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-strip" id="contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <span class="section-kicker">تواصل</span>
+          <h2>جاهز لمشروع رقمي منظّم؟</h2>
+          <p
+          >لنتحدث قليلاً ونرى كيف يمكن لـ nimcode أن تدعم مشروعك بشكل مفيد.</p>
+        </div>
+
+        <div class="contact-strip-actions">
+          <a href="/contact/" class="btn">اطلب الآن</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">nimcode</div>
+          <p
+          >مواقع وبرمجيات وأتمتة للشركات الحديثة.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="/ar/websites/">مواقع إلكترونية</a>
+          <a href="/ar/onlineshop/">متاجر إلكترونية</a>
+          <a href="/ar/restaurants/">مطاعم</a>
+          <a href="/demo/">عرض تجريبي</a>
+          <a href="/ratgeber/">نصائح</a>
+          <a href="/ar/#portfolio">أعمالنا</a>
+          <a href="/contact/">تواصل</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="/impressum.html">Impressum</a>
+          <a href="/datenschutz.html">سياسة الخصوصية</a>
+          <a href="#" id="cookieSettings">إعدادات ملفات تعريف الارتباط</a>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© nimcode</span>
+      </div>
+    </footer>
+  </main>
+
+  <a href="/contact/" class="floating-cta">ابدأ مشروعك</a>
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="تنبيه ملفات تعريف الارتباط">
+    <p>
+      يستخدم هذا الموقع ملفات تعريف الارتباط لأغراض التحليل.
+      <a href="/datenschutz.html">اعرف المزيد</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">رفض</button>
+      <button type="button" id="acceptCookies">موافقة</button>
+    </div>
+  </div>
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>

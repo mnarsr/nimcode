@@ -1,0 +1,63 @@
+/* =====================================================================
+   nimcode – Arabische Seiten (/ar/)
+   Wird nur auf Seiten mit <html lang="ar" dir="rtl"> geladen.
+   Schrift: Cairo (SIL Open Font License), lokal gehostet.
+   ===================================================================== */
+
+@font-face{
+  font-family:"Cairo";
+  src:url("/fonts/cairo-var.woff") format("woff");
+  font-weight:200 1000;
+  font-style:normal;
+  font-display:swap;
+}
+
+html[dir="rtl"] body{
+  font-family:"Cairo", Inter, Arial, sans-serif;
+  line-height:1.75;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3{
+  letter-spacing:0;
+  line-height:1.35;
+}
+
+/* Latein (Preise, Markennamen, Domains) bleibt in der richtigen Reihenfolge */
+html[dir="rtl"] .price,
+html[dir="rtl"] .logo{
+  unicode-bidi:isolate;
+}
+
+html[dir="rtl"] .logo{
+  direction:ltr;
+}
+
+/* Laufband läuft in Leserichtung */
+html.motion[dir="rtl"] .marquee-track{
+  animation-name:marquee-rtl;
+}
+
+@keyframes marquee-rtl{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(50%); }
+}
+
+/* Aurora im Hero auf die andere Seite */
+html.motion[dir="rtl"] .hero::after,
+html.motion[dir="rtl"] .page-hero::after{
+  right:auto;
+  left:-12%;
+}
+
+/* Sprach-Link im Menü */
+.lang-switch{
+  text-decoration:none;
+  font-weight:700;
+}
+
+html[dir="ltr"] .lang-switch,
+html:not([dir]) .lang-switch{
+  font-family:"Cairo", Inter, Arial, sans-serif;
+}

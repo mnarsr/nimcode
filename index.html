@@ -41,8 +41,11 @@
   <meta name="twitter:image" content="https://nimcode.de/og-image.jpg">
 
   <link rel="canonical" href="https://nimcode.de/">
+  <link rel="alternate" hreflang="de" href="https://nimcode.de/">
+  <link rel="alternate" hreflang="ar" href="https://nimcode.de/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://nimcode.de/">
   <link rel="preload" href="/css/style.css?v=20261122" as="style">
-  <link rel="preload" href="/js/app.js?v=20261122" as="script">
+  <link rel="preload" href="/js/app.js?v=20261129" as="script">
   <link rel="stylesheet" href="/css/style.css?v=20261122">
   <link rel="stylesheet" href="/css/motion.css?v=20261121">
 
@@ -107,18 +110,18 @@
         </button>
 
         <nav class="nav-right" id="siteMenu" aria-label="Hauptnavigation">
-          <a href="/websites/" class="nav-link" data-de="Websites" data-en="Websites">Websites</a>
-        <a href="/onlineshop/" class="nav-link" data-de="Onlineshops" data-en="Online shops">Onlineshops</a>
-          <a href="/restaurants/" class="nav-link" data-de="Restaurants" data-en="Restaurants">Restaurants</a>
-          <a href="/demo/" class="nav-link" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
-          <a href="/ratgeber/" class="nav-link" data-de="Ratgeber" data-en="Guides">Ratgeber</a>
-          <a href="/#services" class="nav-link" data-de="Leistungen" data-en="Services">Leistungen</a>
-          <a href="/#pricing" class="nav-link" data-de="Pakete" data-en="Packages">Pakete</a>
-          <a href="/#portfolio" class="nav-link" data-de="Portfolio" data-en="Portfolio">Portfolio</a>
+          <a href="/websites/" class="nav-link">Websites</a>
+        <a href="/onlineshop/" class="nav-link">Onlineshops</a>
+          <a href="/restaurants/" class="nav-link">Restaurants</a>
+          <a href="/demo/" class="nav-link">Live-Demo</a>
+          <a href="/ratgeber/" class="nav-link">Ratgeber</a>
+          <a href="/#services" class="nav-link">Leistungen</a>
+          <a href="/#pricing" class="nav-link">Pakete</a>
+          <a href="/#portfolio" class="nav-link">Portfolio</a>
 
-          <button id="langToggle" class="nav-btn" type="button" aria-label="Sprache wechseln">EN</button>
+          <a class="nav-btn lang-switch" href="/ar/" hreflang="ar" lang="ar" title="العربية">عربي</a>
           <button id="themeToggle" class="nav-btn" type="button" aria-label="Dark Mode umschalten" aria-pressed="false">🌙</button>
-          <a href="/contact/" class="cta" data-de="Projekt anfragen" data-en="Request project">Projekt anfragen</a>
+          <a href="/contact/" class="cta">Projekt anfragen</a>
         </nav>
       </div>
     </header>
@@ -130,22 +133,16 @@
     <div class="hero-text">
       <span
         class="eyebrow"
-        data-de="Websites · Bestellsysteme · Automatisierung"
-        data-en="Websites · Ordering systems · Automation"
       >
         Websites · Bestellsysteme · Automatisierung
       </span>
 
       <h1
-        data-de="Bestellsystem, Website und Kassen‑App für Ihr Restaurant."
-        data-en="Ordering system, website and cash register app for your restaurant."
       >
         Bestellsystem, Website und Kassen‑App für Ihr Restaurant.
       </h1>
 
       <p
-        data-de="nimcode baut Websites, Bestellsysteme und Automatisierungen für Restaurants und lokale Betriebe: persönlich, schnell und ohne Plattform-Provision."
-        data-en="nimcode builds websites, ordering systems and automation for restaurants and local businesses: personal, fast and without platform commission."
       >
         nimcode baut Websites, Bestellsysteme und Automatisierungen für Restaurants und lokale Betriebe: persönlich, schnell und ohne Plattform-Provision.
       </p>
@@ -154,8 +151,6 @@
         <a
           href="/restaurants/"
           class="btn"
-          data-de="Restaurant-Lösung ansehen"
-          data-en="See the restaurant solution"
         >
           Restaurant-Lösung ansehen
         </a>
@@ -163,17 +158,15 @@
         <a
           href="/contact/"
           class="btn btn-secondary"
-          data-de="Projekt anfragen"
-          data-en="Request project"
         >
           Projekt anfragen
         </a>
       </div>
 
       <div class="hero-points">
-        <span data-de="Ohne Plattform-Provision" data-en="No platform commission">Ohne Plattform-Provision</span>
-        <span data-de="Alarm &amp; Bon-Druck" data-en="Alarm &amp; receipt printing">Alarm &amp; Bon-Druck</span>
-        <span data-de="Persönliche Einrichtung" data-en="Personal setup">Persönliche Einrichtung</span>
+        <span>Ohne Plattform-Provision</span>
+        <span>Alarm &amp; Bon-Druck</span>
+        <span>Persönliche Einrichtung</span>
       </div>
     </div>
 
@@ -191,24 +184,24 @@
 <div class="marquee" aria-label="Branchen">
       <div class="marquee-track">
         <div class="marquee-group">
-          <span data-de="Handwerker" data-en="Tradespeople">Handwerker</span>
-          <span data-de="Hausmeister" data-en="Caretakers">Hausmeister</span>
-          <span data-de="Friseure" data-en="Hair salons">Friseure</span>
-          <span data-de="Kosmetik &amp; Nails" data-en="Beauty &amp; nails">Kosmetik &amp; Nails</span>
-          <span data-de="Praxen" data-en="Practices">Praxen</span>
-          <span data-de="Läden" data-en="Shops">Läden</span>
-          <span data-de="Vereine" data-en="Clubs">Vereine</span>
-          <span data-de="Restaurants" data-en="Restaurants">Restaurants</span>
+          <span>Handwerker</span>
+          <span>Hausmeister</span>
+          <span>Friseure</span>
+          <span>Kosmetik &amp; Nails</span>
+          <span>Praxen</span>
+          <span>Läden</span>
+          <span>Vereine</span>
+          <span>Restaurants</span>
         </div>
         <div class="marquee-group" aria-hidden="true">
-          <span data-de="Handwerker" data-en="Tradespeople">Handwerker</span>
-          <span data-de="Hausmeister" data-en="Caretakers">Hausmeister</span>
-          <span data-de="Friseure" data-en="Hair salons">Friseure</span>
-          <span data-de="Kosmetik &amp; Nails" data-en="Beauty &amp; nails">Kosmetik &amp; Nails</span>
-          <span data-de="Praxen" data-en="Practices">Praxen</span>
-          <span data-de="Läden" data-en="Shops">Läden</span>
-          <span data-de="Vereine" data-en="Clubs">Vereine</span>
-          <span data-de="Restaurants" data-en="Restaurants">Restaurants</span>
+          <span>Handwerker</span>
+          <span>Hausmeister</span>
+          <span>Friseure</span>
+          <span>Kosmetik &amp; Nails</span>
+          <span>Praxen</span>
+          <span>Läden</span>
+          <span>Vereine</span>
+          <span>Restaurants</span>
         </div>
       </div>
     </div>
@@ -216,44 +209,44 @@
 <section class="section" id="restaurants">
   <div class="container">
     <div class="section-intro">
-      <span class="section-kicker" data-de="Für Restaurants" data-en="For restaurants">Für Restaurants</span>
-      <h2 data-de="Mehr Direktbestellungen, weniger Provision" data-en="More direct orders, less commission">Mehr Direktbestellungen, weniger Provision</h2>
+      <span class="section-kicker">Für Restaurants</span>
+      <h2>Mehr Direktbestellungen, weniger Provision</h2>
     </div>
 
     <div class="shots-row">
       <figure class="shot" style="--r:.671">
         <img src="/img/options.webp" width="560" height="835" loading="lazy" alt="Auswahl von Größe, Extras und Soßen für eine Pizza">
-        <figcaption data-de="Größe, Extras und Soßen, mit Aufpreis" data-en="Size, extras and sauces, with surcharge">Größe, Extras und Soßen, mit Aufpreis</figcaption>
+        <figcaption>Größe, Extras und Soßen, mit Aufpreis</figcaption>
       </figure>
       <figure class="shot" style="--r:.555">
         <img src="/img/cart.webp" width="494" height="890" loading="lazy" alt="Warenkorb mit gewählten Extras und Anmerkung">
-        <figcaption data-de="Warenkorb mit Anmerkung pro Artikel" data-en="Cart with a note per item">Warenkorb mit Anmerkung pro Artikel</figcaption>
+        <figcaption>Warenkorb mit Anmerkung pro Artikel</figcaption>
       </figure>
       <figure class="shot" style="--r:.504">
         <img src="/img/bon.webp" width="272" height="540" loading="lazy" alt="Bon-Vorschau für den 80-mm-Thermodrucker">
-        <figcaption data-de="Bon für den Thermodrucker in der Küche" data-en="Receipt for the thermal printer in the kitchen">Bon für den Thermodrucker in der Küche</figcaption>
+        <figcaption>Bon für den Thermodrucker in der Küche</figcaption>
       </figure>
     </div>
 
     <div class="services services-3 restaurant-cards">
       <article class="card service-card">
-        <h3 data-de="Website & Online-Bestellung" data-en="Website & online ordering">Website & Online-Bestellung</h3>
-        <p data-de="Ihre eigene Bestellseite mit WooCommerce: Gäste bestellen direkt bei Ihnen, ohne Plattform-Provision." data-en="Your own ordering site with WooCommerce: guests order directly from you, without platform commission.">Ihre eigene Bestellseite mit WooCommerce: Gäste bestellen direkt bei Ihnen, ohne Plattform-Provision.</p>
+        <h3>Website & Online-Bestellung</h3>
+        <p>Ihre eigene Bestellseite mit WooCommerce: Gäste bestellen direkt bei Ihnen, ohne Plattform-Provision.</p>
       </article>
       <article class="card service-card">
-        <h3 data-de="QR-Menü" data-en="QR menu">QR-Menü</h3>
-        <p data-de="Zweisprachige Speisekarte per QR-Code, schnell auf dem Handy, mit direktem Anruf oder WhatsApp." data-en="Bilingual menu via QR code, fast on mobile, with direct call or WhatsApp.">Zweisprachige Speisekarte per QR-Code, schnell auf dem Handy, mit direktem Anruf oder WhatsApp.</p>
+        <h3>QR-Menü</h3>
+        <p>Zweisprachige Speisekarte per QR-Code, schnell auf dem Handy, mit direktem Anruf oder WhatsApp.</p>
       </article>
       <article class="card service-card">
         <h3>Nimcode-KDS</h3>
-        <p data-de="Kassen-App für Website-Bestellungen: Alarm bei neuen Bestellungen, Bon-Druck auf dem Thermodrucker, Touch-Bedienung." data-en="Cashier app for website orders: alarm for new orders, receipt printing on thermal printers, touch operation.">Kassen-App für Website-Bestellungen: Alarm bei neuen Bestellungen, Bon-Druck auf dem Thermodrucker, Touch-Bedienung.</p>
+        <p>Kassen-App für Website-Bestellungen: Alarm bei neuen Bestellungen, Bon-Druck auf dem Thermodrucker, Touch-Bedienung.</p>
       </article>
     </div>
 
     <p class="section-cta hero-actions">
-      <a href="/restaurants/" class="btn" data-de="Alle Details ansehen" data-en="See all details">Alle Details ansehen</a>
-      <a href="/demo/" class="btn btn-secondary" data-de="Live-Demo ansehen" data-en="View live demo">Live-Demo ansehen</a>
-      <a href="/contact/" class="btn btn-secondary" data-de="Demo anfragen" data-en="Request a demo">Demo anfragen</a>
+      <a href="/restaurants/" class="btn">Alle Details ansehen</a>
+      <a href="/demo/" class="btn btn-secondary">Live-Demo ansehen</a>
+      <a href="/contact/" class="btn btn-secondary">Demo anfragen</a>
     </p>
   </div>
 </section>
@@ -261,8 +254,8 @@
 <section class="section" id="services">
   <div class="container">
     <div class="section-intro">
-      <span class="section-kicker" data-de="Leistungen" data-en="Services">Leistungen</span>
-      <h2 data-de="Digitale Lösungen für moderne Unternehmen" data-en="Digital solutions for modern businesses">
+      <span class="section-kicker">Leistungen</span>
+      <h2>
         Digitale Lösungen für moderne Unternehmen
       </h2>
     </div>
@@ -283,10 +276,8 @@
           </svg>
         </div>
 
-        <h3 data-de="Webentwicklung" data-en="Web Development">Webentwicklung</h3>
+        <h3>Webentwicklung</h3>
         <p
-          data-de="Professionelle Websites, Landing Pages und digitale Markenauftritte mit Fokus auf Geschwindigkeit, UX und Conversion."
-          data-en="Professional websites, landing pages, and digital brand presences focused on speed, UX, and conversion."
         >
           Professionelle Websites, Landing Pages und digitale Markenauftritte mit Fokus auf Geschwindigkeit, UX und Conversion.
         </p>
@@ -305,10 +296,8 @@
           </svg>
         </div>
 
-        <h3 data-de="Software" data-en="Software">Software</h3>
+        <h3>Software</h3>
         <p
-          data-de="Interne Tools und individuelle Webanwendungen, die Prozesse digitalisieren und den Arbeitsalltag erleichtern."
-          data-en="Internal tools and custom web applications that digitize processes and simplify daily work."
         >
           Interne Tools und individuelle Webanwendungen, die Prozesse digitalisieren und den Arbeitsalltag erleichtern.
         </p>
@@ -326,10 +315,8 @@
           </svg>
         </div>
 
-        <h3 data-de="Automatisierung" data-en="Automation">Automatisierung</h3>
+        <h3>Automatisierung</h3>
         <p
-          data-de="Smarte Automatisierung für wiederkehrende Aufgaben, Datentransfers und interne Abläufe mit weniger manuellem Aufwand."
-          data-en="Smart automation for recurring tasks, data transfers, and internal workflows with less manual effort."
         >
           Smarte Automatisierung für wiederkehrende Aufgaben, Datentransfers und interne Abläufe mit weniger manuellem Aufwand.
         </p>
@@ -350,10 +337,8 @@
           </svg>
         </div>
 
-        <h3 data-de="IT Beratung" data-en="IT Consulting">IT Beratung</h3>
+        <h3>IT Beratung</h3>
         <p
-          data-de="Technische Beratung mit Blick auf Struktur, Machbarkeit, Skalierbarkeit und langfristige Wartbarkeit."
-          data-en="Technical consulting focused on structure, feasibility, scalability, and long-term maintainability."
         >
           Technische Beratung mit Blick auf Struktur, Machbarkeit, Skalierbarkeit und langfristige Wartbarkeit.
         </p>
@@ -365,16 +350,12 @@
     <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-copy">
-          <span class="section-kicker" data-de="Über nimcode" data-en="About nimcode">Über nimcode</span>
+          <span class="section-kicker">Über nimcode</span>
           <h2
-            data-de="Technisch stark, visuell klar und pragmatisch in der Umsetzung."
-            data-en="Technically strong, visually clear, and pragmatic in execution."
           >
             Technisch stark, visuell klar und pragmatisch in der Umsetzung.
           </h2>
           <p
-            data-de="nimcode verbindet modernes Design mit technischem Verständnis. Der Fokus liegt auf digitalen Lösungen, die nicht nur gut aussehen, sondern im Alltag funktionieren, Vertrauen schaffen und sauber weiterentwickelt werden können."
-            data-en="nimcode combines modern design with technical understanding. The focus is on digital solutions that not only look good, but also work in daily business, build trust, and can be developed cleanly over time."
           >
             nimcode verbindet modernes Design mit technischem Verständnis. Der Fokus liegt auf digitalen Lösungen, die nicht nur gut aussehen, sondern im Alltag funktionieren, Vertrauen schaffen und sauber weiterentwickelt werden können.
           </p>
@@ -382,30 +363,24 @@
 
         <div class="about-cards">
           <article class="mini-card">
-            <strong data-de="Struktur zuerst" data-en="Structure first">Struktur zuerst</strong>
+            <strong>Struktur zuerst</strong>
             <p
-              data-de="Klare Informationsarchitektur und nachvollziehbare Nutzerführung."
-              data-en="Clear information architecture and understandable user guidance."
             >
               Klare Informationsarchitektur und nachvollziehbare Nutzerführung.
             </p>
           </article>
 
           <article class="mini-card">
-            <strong data-de="Performance im Fokus" data-en="Performance in focus">Performance im Fokus</strong>
+            <strong>Performance im Fokus</strong>
             <p
-              data-de="Schnelle Ladezeiten, reduzierter Ballast und bessere User Experience."
-              data-en="Fast loading times, reduced overhead, and better user experience."
             >
               Schnelle Ladezeiten, reduzierter Ballast und bessere User Experience.
             </p>
           </article>
 
           <article class="mini-card">
-            <strong data-de="Sauber erweiterbar" data-en="Cleanly extendable">Sauber erweiterbar</strong>
+            <strong>Sauber erweiterbar</strong>
             <p
-              data-de="Code und Struktur, die langfristig gepflegt und erweitert werden können."
-              data-en="Code and structure that can be maintained and extended long term."
             >
               Code und Struktur, die langfristig gepflegt und erweitert werden können.
             </p>
@@ -417,8 +392,8 @@
     <section class="section pricing" id="pricing">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker" data-de="Pakete" data-en="Packages">Pakete</span>
-          <h2 data-de="Klare Einstiegspunkte für unterschiedliche Anforderungen" data-en="Clear starting points for different needs">
+          <span class="section-kicker">Pakete</span>
+          <h2>
             Klare Einstiegspunkte für unterschiedliche Anforderungen
           </h2>
         </div>
@@ -426,40 +401,40 @@
         <div class="pricing-grid">
           <article class="price-card">
             <h3>Starter</h3>
-            <p class="price" data-de="ab 590€" data-en="from €590">ab 590€</p>
+            <p class="price">ab 590€</p>
             <ul>
-              <li data-de="Onepage Website" data-en="One-page website">Onepage Website</li>
-              <li data-de="Kontaktformular" data-en="Contact form">Kontaktformular</li>
-              <li data-de="Responsive Design" data-en="Responsive design">Responsive Design</li>
+              <li>Onepage Website</li>
+              <li>Kontaktformular</li>
+              <li>Responsive Design</li>
             </ul>
-            <a href="/contact/" class="btn" data-de="Anfragen" data-en="Request">Anfragen</a>
+            <a href="/contact/" class="btn">Anfragen</a>
           </article>
 
           <article class="price-card highlight">
-            <span class="price-badge" data-de="Empfohlen" data-en="Recommended">Empfohlen</span>
+            <span class="price-badge">Empfohlen</span>
             <h3>Business</h3>
-            <p class="price" data-de="ab 1200€" data-en="from €1200">ab 1200€</p>
+            <p class="price">ab 1200€</p>
             <ul>
-              <li data-de="Mehrseitige Website" data-en="Multi-page website">Mehrseitige Website</li>
-              <li data-de="SEO Struktur" data-en="SEO structure">SEO Struktur</li>
-              <li data-de="Performance Optimierung" data-en="Performance optimization">Performance Optimierung</li>
+              <li>Mehrseitige Website</li>
+              <li>SEO Struktur</li>
+              <li>Performance Optimierung</li>
             </ul>
-            <a href="/contact/" class="btn" data-de="Anfragen" data-en="Request">Anfragen</a>
+            <a href="/contact/" class="btn">Anfragen</a>
           </article>
 
           <article class="price-card">
             <h3>Automation</h3>
-            <p class="price" data-de="individuell" data-en="custom">individuell</p>
+            <p class="price">individuell</p>
             <ul>
-              <li data-de="Prozessautomatisierung" data-en="Process automation">Prozessautomatisierung</li>
-              <li data-de="Integration" data-en="Integration">Integration</li>
-              <li data-de="Beratung" data-en="Consulting">Beratung</li>
+              <li>Prozessautomatisierung</li>
+              <li>Integration</li>
+              <li>Beratung</li>
             </ul>
-            <a href="/contact/" class="btn" data-de="Anfragen" data-en="Request">Anfragen</a>
+            <a href="/contact/" class="btn">Anfragen</a>
           </article>
         </div>
 
-        <p class="price-note" data-de="Alle Preise zzgl. MwSt. Wartung & Hosting auf Wunsch ab 29 €/Monat." data-en="All prices excl. VAT. Maintenance & hosting optional from €29/month.">Alle Preise zzgl. MwSt. Wartung & Hosting auf Wunsch ab 29 €/Monat.</p>
+        <p class="price-note">Alle Preise zzgl. MwSt. Wartung & Hosting auf Wunsch ab 29 €/Monat.</p>
       </div>
     </section>
 
@@ -467,8 +442,8 @@
   <div class="container">
     <div class="section-head">
       <div>
-        <span class="section-kicker" data-de="Portfolio" data-en="Portfolio">Portfolio</span>
-        <h2 data-de="Ausgewählte Arbeiten" data-en="Selected work">Ausgewählte Arbeiten</h2>
+        <span class="section-kicker">Portfolio</span>
+        <h2>Ausgewählte Arbeiten</h2>
       </div>
 
       <div class="slider-controls">
@@ -476,8 +451,6 @@
           class="nav-btn portfolio-prev"
           type="button"
           aria-label="Previous project"
-          data-de="←"
-          data-en="←"
         >
           ←
         </button>
@@ -485,8 +458,6 @@
           class="nav-btn portfolio-next"
           type="button"
           aria-label="Next project"
-          data-de="→"
-          data-en="→"
         >
           →
         </button>
@@ -503,8 +474,8 @@
       >
         <div class="portfolio-media seniores-preview" aria-hidden="true">
           <div class="portfolio-overlay">
-            <span class="portfolio-status" data-de="Live Projekt" data-en="Live Project">Live Projekt</span>
-            <span class="portfolio-type" data-de="Restaurant Website" data-en="Restaurant Website">Restaurant Website</span>
+            <span class="portfolio-status">Live Projekt</span>
+            <span class="portfolio-type">Restaurant Website</span>
           </div>
         </div>
 
@@ -514,8 +485,6 @@
           <strong>Seniores Pizza & Pasta</strong>
 
           <p
-            data-de="Digitale Restaurant-Website mit klarer Menüstruktur, mobilem Nutzungsschwerpunkt und Fokus auf einfache Auswahl."
-            data-en="Digital restaurant website with a clear menu structure, mobile-first usage, and a focus on easy selection."
           >
             Digitale Restaurant-Website mit klarer Menüstruktur, mobilem Nutzungsschwerpunkt und Fokus auf einfache Auswahl.
           </p>
@@ -537,8 +506,8 @@
       >
         <div class="portfolio-media elbhelfer-preview" aria-hidden="true">
           <div class="portfolio-overlay">
-            <span class="portfolio-status" data-de="Live Projekt" data-en="Live Project">Live Projekt</span>
-            <span class="portfolio-type" data-de="Service Website" data-en="Service Website">Service Website</span>
+            <span class="portfolio-status">Live Projekt</span>
+            <span class="portfolio-type">Service Website</span>
           </div>
         </div>
 
@@ -548,8 +517,6 @@
           <strong>ELBHELFER</strong>
 
           <p
-            data-de="Moderner Webauftritt für einen lokalen Servicebetrieb mit klarer Leistungsdarstellung und direkter Kontaktmöglichkeit."
-            data-en="Modern website for a local service business with clear service presentation and direct contact options."
           >
             Moderner Webauftritt für einen lokalen Servicebetrieb mit klarer Leistungsdarstellung und direkter Kontaktmöglichkeit.
           </p>
@@ -570,8 +537,8 @@
       >
         <div class="portfolio-media mologistik-preview" aria-hidden="true">
           <div class="portfolio-overlay">
-            <span class="portfolio-status" data-de="Live Projekt" data-en="Live Project">Live Projekt</span>
-            <span class="portfolio-type" data-de="Service Website" data-en="Service Website">Service Website</span>
+            <span class="portfolio-status">Live Projekt</span>
+            <span class="portfolio-type">Service Website</span>
           </div>
         </div>
 
@@ -581,8 +548,6 @@
           <strong>MO-Logistik</strong>
 
           <p
-            data-de="Webauftritt für einen Logistikdienstleister mit klarer Leistungsübersicht und direkter Anfrage."
-            data-en="Website for a logistics provider with a clear service overview and direct inquiry."
           >
             Webauftritt für einen Logistikdienstleister mit klarer Leistungsübersicht und direkter Anfrage.
           </p>
@@ -604,8 +569,8 @@
       >
         <div class="portfolio-media zeidan-preview" aria-hidden="true">
           <div class="portfolio-overlay">
-            <span class="portfolio-status" data-de="Live Projekt" data-en="Live Project">Live Projekt</span>
-            <span class="portfolio-type" data-de="E-Commerce" data-en="E-Commerce">E-Commerce</span>
+            <span class="portfolio-status">Live Projekt</span>
+            <span class="portfolio-type">E-Commerce</span>
           </div>
         </div>
 
@@ -615,8 +580,6 @@
           <strong>Zeidan AB</strong>
 
           <p
-            data-de="Strukturierte E-Commerce-Präsenz mit großem Sortiment, klarer Navigation und skalierbarer Produktdarstellung."
-            data-en="Structured e-commerce presence with a large assortment, clear navigation, and scalable product presentation."
           >
             Strukturierte E-Commerce-Präsenz mit großem Sortiment, klarer Navigation und skalierbarer Produktdarstellung.
           </p>
@@ -638,8 +601,8 @@
       >
         <div class="portfolio-media qrmenu-preview" aria-hidden="true">
           <div class="portfolio-overlay">
-            <span class="portfolio-status" data-de="Live Projekt" data-en="Live Project">Live Projekt</span>
-            <span class="portfolio-type" data-de="QR Menü" data-en="QR Menu">QR Menü</span>
+            <span class="portfolio-status">Live Projekt</span>
+            <span class="portfolio-type">QR Menü</span>
           </div>
         </div>
 
@@ -649,8 +612,6 @@
           <strong>QR Menu System</strong>
 
           <p
-            data-de="Kompakte zweisprachige QR-Menü-Lösung für schnelle mobile Nutzung und direkte Aktionen wie WhatsApp oder Anruf."
-            data-en="Compact bilingual QR menu solution for fast mobile use and direct actions such as WhatsApp or phone calls."
           >
             Kompakte zweisprachige QR-Menü-Lösung für schnelle mobile Nutzung und direkte Aktionen wie WhatsApp oder Anruf.
           </p>
@@ -669,42 +630,36 @@
     <section class="section faq" id="faq">
       <div class="container faq-grid">
         <div>
-          <span class="section-kicker" data-de="FAQ" data-en="FAQ">FAQ</span>
-          <h2 data-de="Häufige Fragen" data-en="Frequently asked questions">Häufige Fragen</h2>
+          <span class="section-kicker">FAQ</span>
+          <h2>Häufige Fragen</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary data-de="Für wen ist nimcode geeignet?" data-en="Who is nimcode for?">
+            <summary>
               Für wen ist nimcode geeignet?
             </summary>
             <p
-              data-de="Für Unternehmen, Selbstständige und Projekte, die eine moderne, professionelle und technisch saubere digitale Lösung brauchen."
-              data-en="For businesses, self-employed professionals, and projects that need a modern, professional, and technically clean digital solution."
             >
               Für Unternehmen, Selbstständige und Projekte, die eine moderne, professionelle und technisch saubere digitale Lösung brauchen.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Gibt es auch individuelle Lösungen?" data-en="Are custom solutions possible?">
+            <summary>
               Gibt es auch individuelle Lösungen?
             </summary>
             <p
-              data-de="Ja. Neben Einstiegspaketen realisiert nimcode auch individuelle Websites, interne Tools und Automatisierungslösungen."
-              data-en="Yes. In addition to entry packages, nimcode also delivers custom websites, internal tools, and automation solutions."
             >
               Ja. Neben Einstiegspaketen realisiert nimcode auch individuelle Websites, interne Tools und Automatisierungslösungen.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary data-de="Wie läuft eine Zusammenarbeit ab?" data-en="How does a collaboration work?">
+            <summary>
               Wie läuft eine Zusammenarbeit ab?
             </summary>
             <p
-              data-de="In der Regel mit einem kurzen Erstgespräch, einer sauberen Struktur für Inhalte und Anforderungen und anschließend der Umsetzung mit finaler Abstimmung."
-              data-en="Usually with a short initial conversation, a clean structure for content and requirements, followed by implementation and final coordination."
             >
               In der Regel mit einem kurzen Erstgespräch, einer sauberen Struktur für Inhalte und Anforderungen und anschließend der Umsetzung mit finaler Abstimmung.
             </p>
@@ -716,20 +671,18 @@
     <section class="section contact-strip" id="contact">
       <div class="container contact-strip-inner">
         <div>
-          <span class="section-kicker" data-de="Kontakt" data-en="Contact">Kontakt</span>
-          <h2 data-de="Bereit für ein digitales Projekt mit Struktur?" data-en="Ready for a digital project with structure?">
+          <span class="section-kicker">Kontakt</span>
+          <h2>
             Bereit für ein digitales Projekt mit Struktur?
           </h2>
           <p
-            data-de="Lassen Sie uns kurz sprechen und prüfen, wie nimcode Ihr Vorhaben sinnvoll unterstützen kann."
-            data-en="Let’s talk briefly and see how nimcode can support your project in a meaningful way."
           >
             Lassen Sie uns kurz sprechen und prüfen, wie nimcode Ihr Vorhaben sinnvoll unterstützen kann.
           </p>
         </div>
 
         <div class="contact-strip-actions">
-          <a href="/contact/" class="btn" data-de="Jetzt anfragen" data-en="Get in touch">Jetzt anfragen</a>
+          <a href="/contact/" class="btn">Jetzt anfragen</a>
         </div>
       </div>
     </section>
@@ -739,27 +692,25 @@
         <div class="footer-brand">
           <div class="footer-logo">nimcode</div>
           <p
-            data-de="Web, Software und Automatisierung für moderne Unternehmen."
-            data-en="Web, software, and automation for modern businesses."
           >
             Web, Software und Automatisierung für moderne Unternehmen.
           </p>
         </div>
 
         <div class="footer-links">
-          <a href="/websites/" data-de="Websites" data-en="Websites">Websites</a>
-          <a href="/onlineshop/" data-de="Onlineshops" data-en="Online shops">Onlineshops</a>
-          <a href="/restaurants/" data-de="Restaurants" data-en="Restaurants">Restaurants</a>
-          <a href="/demo/" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
-          <a href="/ratgeber/" data-de="Ratgeber" data-en="Guides">Ratgeber</a>
-          <a href="/#portfolio" data-de="Portfolio" data-en="Portfolio">Portfolio</a>
-          <a href="/contact/" data-de="Kontakt" data-en="Contact">Kontakt</a>
+          <a href="/websites/">Websites</a>
+          <a href="/onlineshop/">Onlineshops</a>
+          <a href="/restaurants/">Restaurants</a>
+          <a href="/demo/">Live-Demo</a>
+          <a href="/ratgeber/">Ratgeber</a>
+          <a href="/#portfolio">Portfolio</a>
+          <a href="/contact/">Kontakt</a>
         </div>
 
         <div class="footer-links">
           <a href="/impressum.html">Impressum</a>
           <a href="/datenschutz.html">Datenschutz</a>
-          <a href="#" id="cookieSettings" data-de="Cookie-Einstellungen" data-en="Cookie settings">Cookie-Einstellungen</a>
+          <a href="#" id="cookieSettings">Cookie-Einstellungen</a>
         </div>
 
         <div class="footer-links">
@@ -774,7 +725,7 @@
     </footer>
   </main>
 
-  <a href="/contact/" class="floating-cta" data-de="Projekt starten" data-en="Start project">
+  <a href="/contact/" class="floating-cta">
     Projekt starten
   </a>
   <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
@@ -787,7 +738,7 @@
       <button type="button" id="acceptCookies">Akzeptieren</button>
     </div>
   </div>
-  <script src="/js/app.js?v=20261122" defer></script>
+  <script src="/js/app.js?v=20261129" defer></script>
   <script src="/js/motion.js?v=20261121" defer></script>
   <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
 </body>
