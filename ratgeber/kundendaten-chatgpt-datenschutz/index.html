@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("nimcode-theme");
+      if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F3D3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>Kundendaten in ChatGPT? Datenschutz-Check für kleine Betriebe | nimcode</title>
+  <meta name="description" content="Welche Daten dürfen in ChatGPT & Co., welche nicht? Datenschutz-Check für Handwerker, Salons, Praxen und Restaurants – mit Einstellungen, Vorlagen und KI-Regeln für Ihr Team.">
+  <meta name="author" content="nimcode">
+
+  <meta property="og:title" content="Kundendaten in ChatGPT? Datenschutz-Check für kleine Betriebe | nimcode">
+  <meta property="og:description" content="Welche Daten dürfen in ChatGPT & Co., welche nicht? Datenschutz-Check für Handwerker, Salons, Praxen und Restaurants – mit Einstellungen, Vorlagen und KI-Regeln für Ihr Team.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://nimcode.de/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <meta property="og:site_name" content="nimcode">
+  <meta property="og:image" content="https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://nimcode.de/ratgeber/kundendaten-chatgpt-datenschutz/">
+  <link rel="stylesheet" href="/css/style.css?v=20261123">
+  <link rel="stylesheet" href="/css/motion.css?v=20261121">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Welche Kundendaten gehören nicht in ChatGPT? Datenschutz-Check für kleine Betriebe",
+  "description": "Welche Daten dürfen in ChatGPT & Co., welche nicht? Datenschutz-Check für Handwerker, Salons, Praxen und Restaurants – mit Einstellungen, Vorlagen und KI-Regeln für Ihr Team.",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "inLanguage": "de",
+  "author": {
+    "@type": "Person",
+    "name": "Manar Sras",
+    "url": "https://nimcode.de/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "nimcode",
+    "url": "https://nimcode.de/"
+  },
+  "mainEntityOfPage": "https://nimcode.de/ratgeber/kundendaten-chatgpt-datenschutz/",
+  "image": "https://nimcode.de/img/og/kundendaten-chatgpt-datenschutz.jpg"
+}
+  </script>
+  <script>
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-BBJQE9YXKF';
+      document.head.appendChild(script);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-BBJQE9YXKF');
+    };
+  </script>
+</head>
+<body>
+  <div id="progressBar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">nimcode</div>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <a href="/" class="logo" aria-label="nimcode Startseite">nimcode</a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="siteMenu">☰</button>
+
+      <nav class="nav-right" id="siteMenu" aria-label="Hauptnavigation">
+        <a href="/websites/" class="nav-link">Websites</a>
+        <a href="/onlineshop/" class="nav-link">Onlineshops</a>
+        <a href="/restaurants/" class="nav-link">Restaurants</a>
+        <a href="/demo/" class="nav-link">Live-Demo</a>
+        <a href="/ratgeber/" class="nav-link" aria-current="page">Ratgeber</a>
+        <a href="/#services" class="nav-link">Leistungen</a>
+        <a href="/#pricing" class="nav-link">Pakete</a>
+        <a href="/#portfolio" class="nav-link">Portfolio</a>
+
+        <a class="nav-btn lang-switch" href="/ar/" hreflang="ar" lang="ar" title="العربية">عربي</a>
+        <button id="themeToggle" class="nav-btn" type="button" aria-label="Dark Mode umschalten" aria-pressed="false">🌙</button>
+        <a href="/contact/" class="cta">Projekt anfragen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="section article">
+      <div class="container article-container">
+        <nav class="breadcrumb" aria-label="Brotkrümelnavigation"><a href="/">Start</a> › <a href="/ratgeber/">Ratgeber</a> › <span>Kundendaten und ChatGPT</span></nav>
+        <span class="section-kicker">KI im Alltag</span>
+        <h1>Welche Kundendaten gehören nicht in ChatGPT? Der Datenschutz-Check für kleine Betriebe</h1>
+        <p class="article-meta"><time datetime="2026-12-01">1. Dezember 2026</time> · Lesezeit 6 Min. · von Manar Sras, nimcode</p>
+        <div class="prose">
+
+<p class="lead">KI-Tools wie ChatGPT, Microsoft Copilot oder Google Gemini sparen kleinen Betrieben jeden Tag Zeit: für Antworten auf Bewertungen, Angebote oder Texte für die Website. Aber alles, was Sie dort eintippen, verlässt Ihren Betrieb. Mit ein paar einfachen Regeln nutzen Sie KI trotzdem entspannt und ohne Datenschutz-Bauchweh.</p>
+
+<p>Eine gute Faustregel: <strong>Was Sie nicht auf eine Postkarte schreiben würden, gehört nicht in ein öffentliches KI-Tool.</strong></p>
+
+<h2>Diese Daten gehören nicht hinein</h2>
+<ul class="check-list">
+  <li><strong>Kontaktdaten von Kunden:</strong> Namen, Adressen, Telefonnummern und E-Mail-Adressen.</li>
+  <li><strong>Gesundheitsdaten:</strong> Behandlungen, Diagnosen, Allergien oder Unverträglichkeiten. Sie gehören nach Art. 9 DSGVO zu den besonders geschützten Daten. Für Praxen gilt zusätzlich die Schweigepflicht.</li>
+  <li><strong>Bank- und Zahlungsdaten:</strong> IBAN, Kartennummern, Rechnungen mit Kundennamen.</li>
+  <li><strong>Daten Ihrer Mitarbeiter:</strong> Krankmeldungen, Gehälter, Bewertungen oder Abmahnungen.</li>
+  <li><strong>Zugangsdaten:</strong> Passwörter, PINs oder Zugänge zu Kassensystemen und Konten.</li>
+</ul>
+
+<h2>Das ist meist kein Problem</h2>
+<ul class="check-list">
+  <li>Texte über Ihren Betrieb, Ihre Leistungen oder Ihre Speisekarte.</li>
+  <li>Allgemeine Fragen, zum Beispiel „Wie formuliere ich eine freundliche Absage?“</li>
+  <li>Kundenanfragen, aus denen Sie vorher alle persönlichen Angaben entfernt haben.</li>
+</ul>
+
+<h2>So arbeiten Sie sicher mit KI – in 4 Schritten</h2>
+<ol class="article-steps">
+  <li><strong>Platzhalter statt echter Daten.</strong> Schreiben Sie [Kunde], [Adresse] oder [Termin] statt echter Angaben. Die echten Daten setzen Sie erst zum Schluss in Ihrem eigenen Programm ein.</li>
+  <li><strong>Training ausschalten.</strong> In ChatGPT unter <em>Einstellungen → Datenkontrollen</em> den Schalter <em>„Das Modell für alle verbessern“</em> deaktivieren. Alternativ einen <em>temporären Chat</em> nutzen: Er wird nicht zum Training verwendet, kann aber laut OpenAI aus Sicherheitsgründen bis zu 30 Tage gespeichert werden.</li>
+  <li><strong>Geschäftlich statt privat.</strong> Nutzen Sie ein eigenes Konto für den Betrieb und nicht das private Konto von Mitarbeitern. Arbeiten mehrere Personen mit KI, lohnt sich ein Business-Tarif: Laut OpenAI werden Inhalte aus Business- und Enterprise-Arbeitsbereichen standardmäßig nicht zum Training verwendet, und ein Vertrag zur Auftragsverarbeitung ist möglich.</li>
+  <li><strong>Ergebnis prüfen.</strong> KI kann Fakten erfinden. Lesen Sie jeden Text, bevor er an Kunden geht, und verschicken Sie ihn in Ihrem eigenen Namen.</li>
+</ol>
+
+<h2>Vorlage: Kundenanfrage beantworten – ohne Kundendaten</h2>
+<pre class="prompt"><code>Du bist Inhaber von [Ihr Betrieb, z. B. „Malerbetrieb in Bad Bramstedt“].
+Schreibe eine freundliche, kurze Antwort auf diese Kundenanfrage.
+Verwende nur die Platzhalter [Kunde], [Datum] und [Preis] – keine echten Namen.
+Ton: per „Sie“, höchstens 5 Sätze, mit klarem nächsten Schritt.
+
+Anfrage (ohne persönliche Daten): „[Inhalt der Anfrage hier einfügen]“</code></pre>
+
+<h2>Vorlage: KI-Regeln für Ihr Team</h2>
+<p>Hängen Sie diese kurzen Regeln aus oder schicken Sie sie Ihrem Team. Passen Sie sie an Ihren Betrieb an:</p>
+<pre class="prompt"><code>KI-Regeln in unserem Betrieb
+1. KI nur mit dem Betriebs-Konto nutzen, nicht mit privaten Konten.
+2. Keine Namen, Adressen, Telefonnummern oder Gesundheitsdaten eingeben.
+3. Platzhalter verwenden: [Kunde], [Adresse], [Termin].
+4. Jeden KI-Text vor dem Versand lesen und anpassen.
+5. Rechtstexte (Impressum, AGB, Verträge) nicht von KI schreiben lassen.
+Bei Unsicherheit: erst fragen, dann eingeben.</code></pre>
+
+<div class="article-note">
+  <strong>Gut zu wissen:</strong> Die Datenschutzkonferenz der deutschen Aufsichtsbehörden hat eine Orientierungshilfe „Künstliche Intelligenz und Datenschutz“ veröffentlicht. Sie empfiehlt unter anderem, zuerst zu prüfen, ob personenbezogene Daten überhaupt nötig sind, KI im Betrieb nur über betriebliche Konten zu nutzen und Ergebnisse immer kritisch zu prüfen.
+</div>
+
+<h2>Darauf sollten Sie achten</h2>
+<ul class="check-list">
+  <li><strong>Einstellungen können sich ändern.</strong> Die Anbieter passen ihre Optionen regelmäßig an. Schauen Sie ab und zu in die Datenschutz-Einstellungen Ihres Tools.</li>
+  <li><strong>KI-Chat auf der Website?</strong> Wenn Sie einen KI-Chatbot auf Ihrer Website einbauen, muss das in Ihre Datenschutzerklärung.</li>
+  <li><strong>Im Zweifel fragen.</strong> Dieser Artikel ist eine praktische Hilfe und keine Rechtsberatung. Bei Gesundheits- oder Mitarbeiterdaten fragen Sie bitte Ihren Datenschutzbeauftragten oder eine Fachanwältin.</li>
+</ul>
+
+<h2>Fazit</h2>
+<p>KI und Datenschutz schließen sich nicht aus. Mit Platzhaltern statt echter Daten, ausgeschaltetem Training und einem Betriebs-Konto sind Sie für den Alltag gut aufgestellt. Und Ihre Kunden können sich darauf verlassen, dass ihre Daten bei Ihnen bleiben.</p>
+
+        </div>
+
+        <aside class="article-cta">
+          <h2>KI im Betrieb – aber richtig?</h2>
+          <p>Ich zeige Ihnen, wie Sie KI für Website, Google-Profil und Kundenanfragen sinnvoll nutzen. Persönlich, verständlich, auf Deutsch oder Arabisch.</p>
+          <div class="hero-actions">
+            <a href="/contact/" class="btn">Kostenlos anfragen</a>
+            <a href="/websites/" class="btn btn-secondary">Websites für kleine Betriebe</a>
+          </div>
+        </aside>
+
+        <p class="article-back"><a href="/ratgeber/">← Alle Ratgeber-Artikel</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">nimcode</div>
+        <p>Web, Software und Automatisierung für moderne Unternehmen.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/websites/">Websites</a>
+        <a href="/onlineshop/">Onlineshops</a>
+        <a href="/restaurants/">Restaurants</a>
+        <a href="/demo/">Live-Demo</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/#portfolio">Portfolio</a>
+        <a href="/contact/">Kontakt</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">Datenschutz</a>
+        <a href="#" id="cookieSettings">Cookie-Einstellungen</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/manar-sras/" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.xing.com/profile/Manar_Sras/" rel="noopener noreferrer">XING</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© nimcode</span>
+    </div>
+  </footer>
+
+  <a href="/contact/" class="floating-cta">Projekt anfragen</a>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+    <p>
+      Diese Website verwendet Cookies für Analysezwecke.
+      <a href="/datenschutz.html">Mehr erfahren</a>
+    </p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookies">Ablehnen</button>
+      <button type="button" id="acceptCookies">Akzeptieren</button>
+    </div>
+  </div>
+
+  <script src="/js/app.js?v=20261129" defer></script>
+  <script src="/js/motion.js?v=20261121" defer></script>
+  <script defer data-domain="nimcode.de" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
